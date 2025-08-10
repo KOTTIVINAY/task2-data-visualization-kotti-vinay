@@ -1,0 +1,1201 @@
+order_date,region,state,category,subcategory,product_name,customer_name,quantity,price,sales,profit
+2021-01-31,East,Illinois,Technology,Phones,Product 126,Customer 58,4,487.34,1949.36,100.79
+2021-12-30,East,Texas,Furniture,Tables,Product 217,Customer 9,2,368.98,737.96,157.75
+2020-05-10,West,Florida,Furniture,Bookcases,Product 259,Customer 155,2,586.0,1172.0,82.9
+2021-07-18,West,Pennsylvania,Furniture,Tables,Product 113,Customer 115,4,208.88,835.52,75.62
+2021-02-04,East,New York,Technology,Accessories,Product 217,Customer 88,1,595.49,595.49,34.86
+2020-12-31,West,Ohio,Office Supplies,Binders,Product 53,Customer 24,4,33.93,135.72,8.15
+2020-11-10,Central,Ohio,Office Supplies,Binders,Product 136,Customer 12,2,243.48,486.96,55.81
+2018-05-02,East,Pennsylvania,Technology,Accessories,Product 41,Customer 142,2,171.78,343.56,45.94
+2019-04-12,Central,Florida,Office Supplies,Storage,Product 36,Customer 12,2,272.8,545.6,46.86
+2021-05-23,Central,Texas,Technology,Phones,Product 120,Customer 26,1,94.1,94.1,7.42
+2018-11-27,South,Ohio,Office Supplies,Paper,Product 84,Customer 95,3,214.81,644.43,24.39
+2018-03-29,Central,Texas,Office Supplies,Binders,Product 88,Customer 137,3,180.45,541.35,23.99
+2021-10-28,West,Georgia,Technology,Phones,Product 195,Customer 70,6,298.97,1793.82,92.72
+2021-01-28,West,Ohio,Technology,Computers,Product 29,Customer 59,1,163.57,163.57,12.6
+2020-05-21,South,Illinois,Furniture,Chairs,Product 34,Customer 55,1,248.92,248.92,31.72
+2018-05-11,Central,Florida,Technology,Computers,Product 256,Customer 102,4,22.33,89.32,8.87
+2021-08-25,West,Illinois,Technology,Accessories,Product 72,Customer 64,3,397.0,1191.0,127.08
+2020-02-09,Central,Pennsylvania,Technology,Computers,Product 299,Customer 103,4,135.48000000000002,541.92,88.28
+2018-12-10,West,Georgia,Office Supplies,Binders,Product 47,Customer 194,5,246.17,1230.85,102.59
+2021-12-08,West,New York,Furniture,Bookcases,Product 217,Customer 153,2,56.53,113.06,21.89
+2020-03-16,South,Georgia,Furniture,Chairs,Product 271,Customer 65,3,44.44,133.32,19.82
+2019-01-21,East,Illinois,Technology,Phones,Product 175,Customer 29,3,292.78,878.34,45.17
+2021-04-30,West,Georgia,Office Supplies,Paper,Product 2,Customer 185,2,238.4,476.8,38.17
+2020-08-13,West,Texas,Technology,Accessories,Product 153,Customer 164,2,357.4,714.8,120.71
+2018-10-04,West,New York,Technology,Computers,Product 192,Customer 196,3,157.8,473.4,60.79
+2021-03-30,East,Ohio,Furniture,Tables,Product 251,Customer 5,2,229.78,459.56,48.8
+2019-04-05,Central,Florida,Furniture,Chairs,Product 30,Customer 62,3,57.59,172.77,28.71
+2021-08-30,East,Georgia,Technology,Phones,Product 36,Customer 195,4,604.86,2419.44,203.46
+2018-01-22,West,Georgia,Technology,Phones,Product 282,Customer 43,2,594.01,1188.02,111.02
+2018-09-10,South,Florida,Office Supplies,Storage,Product 277,Customer 194,2,185.59,371.18,10.21
+2020-01-18,West,Illinois,Technology,Computers,Product 205,Customer 172,4,316.16,1264.64,194.66
+2020-05-06,South,Georgia,Technology,Accessories,Product 62,Customer 64,3,125.63,376.89,36.53
+2019-04-20,Central,California,Furniture,Bookcases,Product 284,Customer 59,1,188.83,188.83,16.92
+2020-12-18,East,Texas,Technology,Phones,Product 31,Customer 59,6,303.1,1818.6,291.7
+2019-05-26,Central,Texas,Furniture,Bookcases,Product 264,Customer 61,2,264.44,528.88,47.01
+2019-12-01,South,Florida,Office Supplies,Storage,Product 277,Customer 34,3,231.15,693.45,62.23
+2020-09-02,South,Florida,Technology,Computers,Product 243,Customer 105,5,214.25,1071.25,98.0
+2018-07-09,East,Pennsylvania,Furniture,Bookcases,Product 182,Customer 109,2,204.46,408.92,63.55
+2020-08-15,East,Texas,Office Supplies,Paper,Product 32,Customer 104,2,233.32,466.64,25.19
+2019-11-18,East,Florida,Technology,Accessories,Product 99,Customer 49,2,138.19,276.38,25.15
+2020-08-15,West,Pennsylvania,Technology,Accessories,Product 94,Customer 72,4,250.06,1000.24,80.3
+2019-07-17,East,Georgia,Office Supplies,Binders,Product 282,Customer 26,1,333.44,333.44,35.68
+2021-06-21,East,Texas,Furniture,Tables,Product 122,Customer 43,1,212.34,212.34,44.64
+2020-04-11,South,Florida,Office Supplies,Paper,Product 206,Customer 16,5,359.82,1799.1,122.32
+2021-02-28,East,Pennsylvania,Furniture,Chairs,Product 136,Customer 117,6,69.11,414.66,32.21
+2019-10-09,South,New York,Office Supplies,Paper,Product 98,Customer 76,2,319.05,638.1,31.67
+2018-01-21,East,Ohio,Furniture,Bookcases,Product 30,Customer 13,2,90.05,180.1,30.39
+2020-04-20,West,California,Technology,Accessories,Product 261,Customer 21,4,28.89,115.56,12.05
+2018-06-16,East,Florida,Furniture,Bookcases,Product 207,Customer 31,5,224.97,1124.85,176.87
+2021-07-21,East,Texas,Technology,Phones,Product 215,Customer 169,2,283.87,567.74,41.42
+2019-01-23,Central,Illinois,Technology,Computers,Product 105,Customer 172,2,114.39,228.78,13.16
+2019-08-24,West,Illinois,Technology,Accessories,Product 203,Customer 34,6,388.35,2330.1,346.19
+2018-11-12,Central,Georgia,Technology,Computers,Product 162,Customer 193,2,127.17,254.34,20.12
+2018-01-14,South,Texas,Furniture,Bookcases,Product 38,Customer 138,4,294.94,1179.76,236.42
+2018-08-30,Central,New York,Furniture,Tables,Product 179,Customer 18,2,242.88,485.76,80.07
+2020-02-16,Central,New York,Furniture,Chairs,Product 225,Customer 140,2,250.17,500.34,62.72
+2021-10-01,East,Illinois,Technology,Accessories,Product 54,Customer 35,2,205.03,410.06,24.82
+2019-07-19,East,New York,Office Supplies,Binders,Product 140,Customer 73,3,469.18,1407.54,147.96
+2020-06-16,Central,Florida,Technology,Phones,Product 136,Customer 130,4,408.58,1634.32,201.91
+2021-09-25,East,Texas,Office Supplies,Paper,Product 217,Customer 71,4,30.23,120.92,12.7
+2018-04-02,Central,New York,Furniture,Bookcases,Product 135,Customer 42,7,174.93,1224.51,139.13
+2021-10-22,South,California,Technology,Accessories,Product 58,Customer 20,2,232.01,464.02,72.54
+2020-08-13,East,Ohio,Technology,Phones,Product 299,Customer 142,3,332.66,997.98,177.2
+2021-12-22,West,California,Furniture,Chairs,Product 158,Customer 94,3,23.41,70.23,10.28
+2019-05-24,West,Florida,Furniture,Chairs,Product 53,Customer 91,2,237.41,474.82,101.65
+2020-02-15,West,Florida,Technology,Accessories,Product 84,Customer 46,4,446.62,1786.48,306.99
+2018-02-04,West,Ohio,Office Supplies,Binders,Product 211,Customer 172,2,361.04,722.08,19.3
+2018-07-25,Central,New York,Technology,Phones,Product 56,Customer 98,3,56.02,168.06,9.4
+2021-01-09,West,Florida,Furniture,Chairs,Product 236,Customer 90,5,434.83,2174.15,368.14
+2021-11-12,West,California,Office Supplies,Binders,Product 99,Customer 103,2,190.14,380.28,45.52
+2020-10-22,East,Illinois,Office Supplies,Paper,Product 180,Customer 165,3,297.3,891.9,37.53
+2020-10-18,Central,California,Technology,Accessories,Product 60,Customer 67,1,358.1,358.1,49.58
+2021-11-14,Central,California,Furniture,Tables,Product 56,Customer 153,4,297.53,1190.12,151.33
+2019-07-20,Central,Pennsylvania,Office Supplies,Paper,Product 262,Customer 30,3,185.12,555.36,65.75
+2021-02-03,West,Illinois,Office Supplies,Storage,Product 23,Customer 182,3,12.27,36.81,3.92
+2019-12-04,West,Ohio,Office Supplies,Binders,Product 221,Customer 18,3,416.56,1249.68,133.54
+2019-02-06,Central,Texas,Technology,Accessories,Product 154,Customer 130,6,397.38,2384.28,268.46
+2019-12-31,South,Ohio,Office Supplies,Storage,Product 207,Customer 179,1,273.71,273.71,8.9
+2018-06-11,West,Florida,Office Supplies,Storage,Product 216,Customer 171,3,88.88,266.64,20.85
+2018-07-21,West,Illinois,Office Supplies,Storage,Product 208,Customer 141,3,197.86,593.58,38.89
+2020-09-22,Central,Florida,Furniture,Chairs,Product 221,Customer 149,1,174.04,174.04,23.81
+2018-09-27,Central,Georgia,Technology,Computers,Product 227,Customer 114,3,106.78,320.34,51.84
+2020-03-26,South,New York,Technology,Phones,Product 44,Customer 73,2,64.95,129.9,10.58
+2021-07-18,Central,Texas,Technology,Computers,Product 121,Customer 173,3,202.84,608.52,79.33
+2019-04-01,West,New York,Office Supplies,Binders,Product 13,Customer 12,3,231.26,693.78,19.97
+2021-06-29,East,Georgia,Furniture,Chairs,Product 213,Customer 162,2,106.26,212.52,15.42
+2020-10-13,South,Georgia,Technology,Phones,Product 205,Customer 63,2,479.65,959.3,147.81
+2018-10-23,East,Texas,Furniture,Tables,Product 218,Customer 57,2,296.13,592.26,45.44
+2019-12-21,South,California,Furniture,Tables,Product 286,Customer 64,3,471.8,1415.4,282.17
+2018-12-04,West,Georgia,Furniture,Chairs,Product 272,Customer 144,5,253.69,1268.45,257.71
+2020-05-28,South,Pennsylvania,Technology,Accessories,Product 281,Customer 115,4,470.39,1881.56,114.04
+2020-12-12,South,Georgia,Furniture,Tables,Product 133,Customer 193,1,229.69,229.69,22.86
+2020-03-02,Central,Georgia,Furniture,Tables,Product 123,Customer 71,3,278.43,835.29,138.15
+2018-08-05,Central,Florida,Office Supplies,Binders,Product 140,Customer 86,4,113.94,455.76,54.52
+2020-02-03,East,New York,Office Supplies,Storage,Product 78,Customer 60,3,124.66,373.98,8.63
+2018-07-07,West,Florida,Office Supplies,Storage,Product 33,Customer 107,2,231.74,463.48,49.51
+2019-01-15,South,Pennsylvania,Office Supplies,Paper,Product 32,Customer 53,4,34.27,137.08,12.68
+2019-05-08,East,Pennsylvania,Office Supplies,Paper,Product 245,Customer 2,5,500.26,2501.3,198.19
+2020-11-30,South,Pennsylvania,Office Supplies,Paper,Product 276,Customer 192,3,406.52,1219.56,40.44
+2021-03-26,West,Georgia,Technology,Computers,Product 113,Customer 70,3,326.55,979.65,79.23
+2018-01-15,East,Pennsylvania,Office Supplies,Paper,Product 173,Customer 172,4,281.54,1126.16,72.67
+2018-03-06,West,Georgia,Technology,Accessories,Product 66,Customer 160,3,154.41,463.23,33.01
+2019-06-05,South,California,Technology,Phones,Product 43,Customer 165,3,15.8,47.4,7.14
+2021-09-29,South,New York,Office Supplies,Binders,Product 26,Customer 67,1,374.12,374.12,43.77
+2021-02-26,West,Georgia,Office Supplies,Paper,Product 168,Customer 87,2,114.27,228.54,23.51
+2019-10-10,South,Illinois,Office Supplies,Paper,Product 42,Customer 121,2,238.13,476.26,38.92
+2020-12-22,East,Ohio,Furniture,Tables,Product 115,Customer 167,2,327.06,654.12,88.92
+2021-03-08,East,California,Furniture,Tables,Product 127,Customer 52,5,383.38,1916.9,149.34
+2019-08-16,West,Florida,Furniture,Tables,Product 65,Customer 122,2,309.14,618.28,40.99
+2019-01-27,West,Georgia,Technology,Phones,Product 132,Customer 197,1,217.79,217.79,23.69
+2019-02-23,East,New York,Office Supplies,Binders,Product 160,Customer 28,4,220.9,883.6,94.36
+2018-10-16,Central,Pennsylvania,Technology,Phones,Product 204,Customer 184,3,277.88,833.64,113.95
+2019-01-14,West,Texas,Furniture,Bookcases,Product 155,Customer 176,2,366.23,732.46,67.6
+2018-08-19,East,Ohio,Technology,Phones,Product 273,Customer 110,3,54.01,162.03,22.27
+2020-10-14,East,Ohio,Technology,Accessories,Product 7,Customer 108,3,340.51,1021.53,176.52
+2018-02-10,South,Ohio,Office Supplies,Binders,Product 236,Customer 182,5,274.35,1371.75,31.6
+2020-11-17,West,Illinois,Furniture,Chairs,Product 276,Customer 199,4,36.56,146.24,24.01
+2018-05-15,South,Illinois,Office Supplies,Paper,Product 166,Customer 63,1,444.67,444.67,38.15
+2018-07-20,South,Florida,Furniture,Chairs,Product 238,Customer 146,2,190.38,380.76,75.89
+2020-02-19,South,Ohio,Technology,Computers,Product 15,Customer 127,5,259.31,1296.55,119.95
+2020-07-18,South,Florida,Office Supplies,Binders,Product 182,Customer 67,6,218.07,1308.42,26.92
+2020-11-22,Central,California,Office Supplies,Paper,Product 265,Customer 49,2,45.7,91.4,5.45
+2020-12-07,South,Georgia,Furniture,Bookcases,Product 285,Customer 195,3,104.16,312.48,30.11
+2019-05-18,South,Georgia,Furniture,Tables,Product 230,Customer 5,1,1.54,1.54,0.24
+2019-02-11,West,Pennsylvania,Furniture,Chairs,Product 125,Customer 79,4,208.87,835.48,114.18
+2020-03-15,Central,Georgia,Technology,Computers,Product 284,Customer 136,1,378.92,378.92,35.76
+2018-04-09,Central,Ohio,Office Supplies,Paper,Product 233,Customer 70,3,549.29,1647.87,159.0
+2019-11-15,West,Texas,Office Supplies,Paper,Product 99,Customer 81,4,308.77,1235.08,48.88
+2019-12-27,West,Florida,Furniture,Tables,Product 111,Customer 190,1,313.84,313.84,31.06
+2020-08-18,Central,Texas,Office Supplies,Paper,Product 100,Customer 76,2,242.18,484.36,54.95
+2019-09-05,West,Illinois,Furniture,Chairs,Product 8,Customer 182,2,53.94,107.88,11.39
+2019-10-05,Central,California,Technology,Phones,Product 28,Customer 142,3,195.25,585.75,52.99
+2020-10-25,West,Georgia,Office Supplies,Storage,Product 53,Customer 4,3,52.63,157.89,6.02
+2021-05-26,South,Georgia,Technology,Accessories,Product 226,Customer 88,2,176.31,352.62,41.7
+2019-05-18,Central,Georgia,Furniture,Bookcases,Product 59,Customer 17,2,38.95,77.9,16.68
+2020-02-06,East,California,Office Supplies,Paper,Product 78,Customer 39,4,266.07,1064.28,88.67
+2019-02-02,East,Florida,Technology,Accessories,Product 61,Customer 143,5,284.95,1424.75,147.37
+2020-05-20,West,Pennsylvania,Office Supplies,Storage,Product 231,Customer 114,4,5.54,22.16,2.17
+2020-03-05,South,Illinois,Office Supplies,Storage,Product 292,Customer 159,3,98.98,296.94,24.46
+2019-01-28,East,Florida,Furniture,Tables,Product 109,Customer 68,3,241.85,725.55,129.08
+2018-07-26,West,Florida,Technology,Phones,Product 89,Customer 142,3,216.57,649.71,83.76
+2020-11-04,East,Pennsylvania,Furniture,Bookcases,Product 231,Customer 177,2,177.95,355.9,43.61
+2020-06-10,Central,California,Technology,Accessories,Product 119,Customer 74,4,89.45,357.8,37.81
+2020-05-13,South,Texas,Technology,Accessories,Product 120,Customer 68,4,455.87,1823.48,115.85
+2020-01-13,West,Pennsylvania,Technology,Computers,Product 59,Customer 140,3,44.88,134.64,12.95
+2021-06-18,West,Illinois,Furniture,Tables,Product 73,Customer 19,1,93.31,93.31,13.35
+2019-07-18,Central,Illinois,Furniture,Bookcases,Product 225,Customer 32,1,106.73,106.73,15.63
+2020-10-17,Central,Pennsylvania,Office Supplies,Storage,Product 140,Customer 129,4,305.21,1220.84,65.07
+2018-04-06,South,Texas,Technology,Accessories,Product 21,Customer 111,6,224.47,1346.82,235.01
+2019-04-30,Central,California,Technology,Accessories,Product 47,Customer 59,2,107.87,215.74,16.42
+2021-12-01,East,Illinois,Technology,Computers,Product 296,Customer 11,2,447.52,895.04,85.19
+2018-08-19,South,Illinois,Furniture,Chairs,Product 93,Customer 150,4,153.98,615.92,76.31
+2020-01-19,South,Texas,Office Supplies,Storage,Product 241,Customer 90,4,211.28,845.12,69.6
+2021-04-09,Central,Texas,Office Supplies,Paper,Product 83,Customer 85,1,384.06,384.06,36.69
+2019-06-25,South,Illinois,Office Supplies,Storage,Product 206,Customer 195,1,275.56,275.56,25.04
+2020-11-25,South,Texas,Technology,Phones,Product 162,Customer 65,1,297.36,297.36,26.59
+2019-06-09,South,California,Office Supplies,Binders,Product 278,Customer 119,2,75.43,150.86,9.01
+2021-03-29,West,Ohio,Office Supplies,Binders,Product 256,Customer 161,4,276.2,1104.8,77.0
+2021-06-20,West,Illinois,Office Supplies,Binders,Product 282,Customer 34,5,134.21,671.05,72.34
+2021-01-14,South,Texas,Office Supplies,Paper,Product 15,Customer 162,5,374.95,1874.75,113.04
+2019-08-01,West,Illinois,Technology,Phones,Product 283,Customer 4,2,214.23,428.46,57.13
+2019-11-13,East,Florida,Technology,Accessories,Product 59,Customer 119,2,208.63,417.26,67.62
+2019-07-11,West,Georgia,Furniture,Tables,Product 150,Customer 131,5,178.86,894.3,74.6
+2020-10-09,South,Georgia,Technology,Accessories,Product 242,Customer 63,2,219.59,439.18,23.43
+2019-10-08,West,Pennsylvania,Office Supplies,Storage,Product 98,Customer 154,1,208.5,208.5,24.31
+2020-03-06,West,Texas,Technology,Computers,Product 142,Customer 198,2,289.45,578.9,67.04
+2020-11-17,Central,California,Office Supplies,Paper,Product 145,Customer 186,2,18.55,37.1,3.04
+2021-09-25,South,New York,Office Supplies,Storage,Product 229,Customer 138,2,289.99,579.98,15.16
+2021-09-16,Central,Pennsylvania,Office Supplies,Paper,Product 234,Customer 83,3,115.45,346.35,11.13
+2021-10-03,West,Pennsylvania,Furniture,Tables,Product 120,Customer 199,2,138.36,276.72,47.25
+2021-06-08,Central,Georgia,Office Supplies,Binders,Product 196,Customer 99,1,224.09,224.09,22.72
+2018-07-09,West,Georgia,Technology,Computers,Product 19,Customer 33,3,210.46,631.38,74.83
+2021-06-02,Central,Texas,Technology,Computers,Product 226,Customer 26,2,190.72,381.44,28.72
+2021-11-09,East,New York,Technology,Accessories,Product 210,Customer 168,3,358.41,1075.23,156.31
+2021-11-01,South,Illinois,Furniture,Bookcases,Product 174,Customer 160,2,113.52,227.04,14.32
+2021-07-30,East,Ohio,Technology,Accessories,Product 274,Customer 98,3,198.66,595.98,71.27
+2019-09-25,South,California,Office Supplies,Storage,Product 36,Customer 61,2,50.88,101.76,7.61
+2019-09-20,Central,Florida,Technology,Computers,Product 47,Customer 112,3,205.36,616.08,69.91
+2020-08-30,East,Georgia,Furniture,Tables,Product 86,Customer 178,2,174.06,348.12,41.82
+2021-07-06,East,Ohio,Office Supplies,Binders,Product 29,Customer 76,4,456.76,1827.04,211.08
+2021-10-14,South,New York,Office Supplies,Paper,Product 126,Customer 136,4,301.69,1206.76,28.77
+2019-12-11,West,New York,Office Supplies,Storage,Product 90,Customer 21,6,126.81,760.86,61.93
+2021-12-05,West,Georgia,Technology,Accessories,Product 299,Customer 37,1,31.31,31.31,4.57
+2019-10-11,Central,Georgia,Furniture,Chairs,Product 131,Customer 171,3,209.4,628.2,46.21
+2018-11-14,Central,New York,Furniture,Chairs,Product 38,Customer 114,2,2.07,4.14,0.48
+2021-06-02,Central,Pennsylvania,Office Supplies,Storage,Product 129,Customer 117,3,54.26,162.78,6.09
+2021-06-11,South,Georgia,Office Supplies,Binders,Product 55,Customer 61,1,377.86,377.86,17.57
+2019-11-15,Central,Illinois,Office Supplies,Storage,Product 152,Customer 6,1,307.84,307.84,8.69
+2019-10-26,Central,California,Technology,Accessories,Product 290,Customer 176,5,161.6,808.0,105.0
+2021-10-29,South,Illinois,Technology,Phones,Product 118,Customer 156,4,172.38,689.52,121.29
+2021-06-10,West,Illinois,Office Supplies,Binders,Product 71,Customer 161,5,311.87,1559.35,133.55
+2021-02-10,East,Illinois,Furniture,Tables,Product 226,Customer 9,1,289.01,289.01,32.98
+2019-03-18,West,Texas,Technology,Accessories,Product 152,Customer 84,3,70.66,211.98,27.49
+2019-07-18,West,Florida,Technology,Accessories,Product 68,Customer 139,3,102.18,306.54,23.2
+2021-07-15,Central,New York,Office Supplies,Storage,Product 132,Customer 124,4,174.93,699.72,66.83
+2021-11-10,Central,Texas,Office Supplies,Storage,Product 240,Customer 20,6,242.39,1454.34,108.35
+2021-11-11,South,Ohio,Furniture,Bookcases,Product 47,Customer 102,3,185.84,557.52,98.21
+2021-02-10,East,Georgia,Furniture,Chairs,Product 189,Customer 173,3,187.12,561.36,109.19
+2020-08-09,Central,Pennsylvania,Technology,Computers,Product 191,Customer 28,4,294.83,1179.32,164.58
+2021-01-09,South,California,Technology,Phones,Product 288,Customer 84,4,74.11,296.44,32.61
+2019-11-30,East,Georgia,Technology,Phones,Product 155,Customer 167,1,334.27,334.27,59.81
+2018-04-23,West,California,Office Supplies,Binders,Product 20,Customer 78,1,60.99,60.99,3.67
+2018-01-02,East,Florida,Office Supplies,Binders,Product 276,Customer 35,3,307.98,923.94,35.85
+2019-10-04,Central,Pennsylvania,Office Supplies,Paper,Product 80,Customer 107,4,416.98,1667.92,160.29
+2018-08-08,South,Pennsylvania,Technology,Phones,Product 144,Customer 9,1,92.27,92.27,16.11
+2020-05-04,West,Georgia,Technology,Accessories,Product 228,Customer 61,2,307.24,614.48,42.62
+2021-06-02,Central,Ohio,Office Supplies,Binders,Product 32,Customer 102,4,459.04,1836.16,199.44
+2019-01-20,East,Georgia,Office Supplies,Binders,Product 47,Customer 170,3,140.05,420.15,37.63
+2021-11-27,East,California,Furniture,Tables,Product 171,Customer 63,1,28.85,28.85,5.4
+2021-02-27,West,Texas,Furniture,Tables,Product 284,Customer 54,1,389.39,389.39,60.01
+2020-12-12,West,Ohio,Technology,Phones,Product 76,Customer 153,3,441.32,1323.96,162.7
+2019-12-31,West,New York,Furniture,Chairs,Product 277,Customer 65,4,500.91,2003.64,384.71
+2021-12-10,East,New York,Furniture,Bookcases,Product 8,Customer 92,2,174.47,348.94,64.76
+2018-09-04,Central,California,Furniture,Tables,Product 90,Customer 68,4,132.02,528.08,44.14
+2020-04-15,South,Texas,Furniture,Bookcases,Product 33,Customer 122,3,272.01,816.03,145.01
+2018-07-22,East,Georgia,Office Supplies,Paper,Product 258,Customer 57,6,4.82,28.92,0.92
+2021-04-22,Central,Georgia,Technology,Phones,Product 16,Customer 16,3,492.69,1478.07,109.35
+2018-05-03,South,Texas,Office Supplies,Paper,Product 252,Customer 183,2,431.49,862.98,19.52
+2019-02-05,East,Ohio,Office Supplies,Binders,Product 76,Customer 17,1,120.83,120.83,8.68
+2020-02-06,Central,Pennsylvania,Furniture,Chairs,Product 272,Customer 76,3,315.72,947.16,121.94
+2018-10-21,South,Texas,Office Supplies,Storage,Product 59,Customer 168,4,24.51,98.04,3.27
+2018-10-07,West,Pennsylvania,Technology,Computers,Product 232,Customer 59,1,240.84,240.84,34.83
+2020-06-02,South,Pennsylvania,Office Supplies,Paper,Product 213,Customer 187,4,253.22,1012.88,33.97
+2018-07-17,South,Ohio,Furniture,Chairs,Product 131,Customer 96,4,35.32,141.28,9.77
+2020-09-08,South,Texas,Furniture,Tables,Product 47,Customer 22,2,253.25,506.5,50.61
+2020-01-22,East,Ohio,Furniture,Chairs,Product 67,Customer 143,3,166.83,500.49,92.23
+2018-05-24,Central,Texas,Furniture,Tables,Product 211,Customer 91,1,121.09,121.09,8.48
+2019-09-01,East,Illinois,Technology,Accessories,Product 160,Customer 91,2,207.9,415.8,49.57
+2021-05-09,West,New York,Furniture,Tables,Product 247,Customer 58,3,210.05,630.15,132.26
+2021-02-21,Central,Texas,Furniture,Chairs,Product 143,Customer 147,1,277.39,277.39,35.23
+2018-07-06,East,Illinois,Furniture,Chairs,Product 15,Customer 47,4,33.44,133.76,20.12
+2021-09-11,Central,Ohio,Office Supplies,Storage,Product 180,Customer 2,4,285.06,1140.24,35.81
+2019-04-09,South,Texas,Furniture,Bookcases,Product 73,Customer 190,2,294.94,589.88,88.36
+2021-10-04,East,Florida,Technology,Phones,Product 193,Customer 108,2,142.56,285.12,46.14
+2019-10-22,West,Ohio,Office Supplies,Paper,Product 160,Customer 185,2,256.92,513.84,14.48
+2020-02-03,East,California,Office Supplies,Storage,Product 80,Customer 41,3,471.73,1415.19,162.14
+2020-08-12,East,Illinois,Technology,Phones,Product 227,Customer 170,4,302.87,1211.48,70.38
+2019-02-07,South,Pennsylvania,Office Supplies,Paper,Product 140,Customer 56,4,508.62,2034.48,200.66
+2021-10-01,Central,Pennsylvania,Technology,Phones,Product 57,Customer 73,2,137.59,275.18,40.83
+2018-05-27,South,Illinois,Technology,Computers,Product 24,Customer 57,2,67.0,134.0,21.99
+2021-03-17,East,California,Office Supplies,Storage,Product 105,Customer 78,4,332.47,1329.88,98.24
+2020-05-13,Central,Illinois,Furniture,Bookcases,Product 168,Customer 31,2,188.32,376.64,62.18
+2019-05-04,South,New York,Furniture,Chairs,Product 67,Customer 98,5,74.62,373.1,69.72
+2020-07-17,West,Ohio,Technology,Computers,Product 37,Customer 102,4,240.1,960.4,162.27
+2019-07-05,South,California,Technology,Phones,Product 236,Customer 20,2,357.39,714.78,65.17
+2018-12-04,South,Pennsylvania,Office Supplies,Storage,Product 214,Customer 75,5,298.45,1492.25,59.99
+2020-05-21,East,Ohio,Furniture,Chairs,Product 88,Customer 159,3,170.07,510.21,80.84
+2019-10-03,Central,Texas,Office Supplies,Storage,Product 224,Customer 28,1,25.52,25.52,2.76
+2019-04-18,South,Texas,Furniture,Chairs,Product 203,Customer 80,6,40.64,243.84,49.04
+2018-05-31,West,Ohio,Technology,Accessories,Product 87,Customer 20,2,274.25,548.5,28.32
+2021-12-09,East,Florida,Technology,Computers,Product 179,Customer 90,5,89.19,445.95,72.05
+2021-08-14,West,Florida,Technology,Computers,Product 53,Customer 38,4,299.47,1197.88,133.27
+2018-09-20,West,New York,Office Supplies,Binders,Product 39,Customer 46,3,394.55,1183.65,63.35
+2018-05-24,South,Georgia,Technology,Accessories,Product 290,Customer 165,2,206.57,413.14,65.02
+2018-12-12,Central,Ohio,Technology,Computers,Product 78,Customer 113,1,125.21,125.21,11.92
+2019-09-16,South,Illinois,Furniture,Chairs,Product 141,Customer 152,5,138.39,691.95,134.68
+2020-10-13,East,Illinois,Furniture,Chairs,Product 237,Customer 116,4,23.14,92.56,15.72
+2020-05-30,Central,Illinois,Furniture,Bookcases,Product 40,Customer 166,1,378.15,378.15,33.27
+2018-01-02,South,Georgia,Furniture,Tables,Product 298,Customer 142,4,406.38,1625.52,230.86
+2020-06-15,South,Florida,Technology,Phones,Product 165,Customer 155,2,361.88,723.76,39.31
+2021-08-20,West,California,Office Supplies,Storage,Product 231,Customer 27,5,295.21,1476.05,67.94
+2018-09-11,East,New York,Office Supplies,Storage,Product 21,Customer 64,4,366.45,1465.8,94.85
+2019-03-29,South,New York,Technology,Accessories,Product 187,Customer 96,4,129.7,518.8,75.84
+2020-11-26,South,Ohio,Office Supplies,Paper,Product 27,Customer 162,4,186.42,745.68,82.83
+2021-03-29,East,Ohio,Technology,Accessories,Product 49,Customer 143,3,343.3,1029.9,89.19
+2020-10-11,Central,Illinois,Technology,Accessories,Product 77,Customer 86,2,130.99,261.98,37.06
+2018-01-09,West,Ohio,Furniture,Tables,Product 159,Customer 168,2,82.78,165.56,25.78
+2021-06-10,South,New York,Technology,Computers,Product 44,Customer 80,2,165.56,331.12,48.55
+2021-01-27,Central,New York,Technology,Accessories,Product 270,Customer 24,1,352.55,352.55,58.52
+2020-03-26,South,Ohio,Technology,Computers,Product 10,Customer 93,2,466.59,933.18,75.71
+2018-07-27,West,Ohio,Office Supplies,Binders,Product 249,Customer 50,2,210.51,421.02,11.1
+2021-02-28,West,Texas,Furniture,Bookcases,Product 152,Customer 26,3,374.28,1122.84,84.23
+2019-02-08,East,Ohio,Technology,Computers,Product 68,Customer 153,6,81.5,489.0,52.08
+2018-06-01,West,New York,Office Supplies,Binders,Product 85,Customer 185,5,96.81,484.05,40.24
+2018-02-23,South,Ohio,Office Supplies,Binders,Product 122,Customer 114,3,55.18,165.54,9.68
+2021-02-17,South,Florida,Technology,Accessories,Product 274,Customer 62,5,214.52,1072.6,124.22
+2019-09-20,West,Ohio,Office Supplies,Paper,Product 293,Customer 113,2,88.63,177.26,11.92
+2019-08-10,South,Pennsylvania,Office Supplies,Paper,Product 83,Customer 52,1,2.0,2.0,0.07
+2021-12-14,Central,California,Technology,Phones,Product 247,Customer 96,3,20.95,62.85,8.13
+2021-12-16,East,Illinois,Technology,Phones,Product 43,Customer 196,2,197.53,395.06,46.28
+2018-04-14,South,New York,Furniture,Chairs,Product 224,Customer 24,1,362.67,362.67,54.95
+2018-09-11,Central,California,Furniture,Chairs,Product 213,Customer 14,4,113.37,453.48,33.53
+2021-06-04,Central,Florida,Office Supplies,Storage,Product 198,Customer 21,2,215.53,431.06,46.31
+2021-02-09,East,Ohio,Office Supplies,Binders,Product 51,Customer 183,4,124.33,497.32,23.61
+2019-05-25,West,New York,Technology,Accessories,Product 20,Customer 74,3,250.07,750.21,96.8
+2018-04-09,West,Georgia,Office Supplies,Storage,Product 230,Customer 158,5,276.31,1381.55,115.55
+2018-06-02,East,Illinois,Furniture,Bookcases,Product 111,Customer 39,1,441.83,441.83,34.6
+2020-07-02,South,Texas,Technology,Computers,Product 148,Customer 61,3,344.53,1033.59,67.94
+2020-05-27,East,Florida,Office Supplies,Binders,Product 215,Customer 164,3,166.27,498.81,56.95
+2018-12-04,East,Texas,Technology,Accessories,Product 256,Customer 153,4,112.5,450.0,23.09
+2020-04-01,West,New York,Technology,Phones,Product 150,Customer 110,6,38.44,230.64,11.88
+2021-04-01,Central,Florida,Furniture,Tables,Product 293,Customer 107,2,216.28,432.56,59.59
+2020-08-14,East,Ohio,Furniture,Tables,Product 35,Customer 135,2,223.98,447.96,51.47
+2018-06-10,East,Pennsylvania,Technology,Computers,Product 241,Customer 12,5,55.85,279.25,38.39
+2020-03-11,Central,Illinois,Technology,Accessories,Product 9,Customer 92,2,170.13,340.26,52.33
+2019-02-02,West,Texas,Furniture,Chairs,Product 298,Customer 189,5,415.01,2075.05,317.8
+2021-07-24,East,Ohio,Office Supplies,Binders,Product 280,Customer 87,4,36.36,145.44,9.17
+2020-03-26,South,Georgia,Technology,Phones,Product 94,Customer 35,2,148.38,296.76,28.18
+2021-11-16,South,California,Furniture,Tables,Product 151,Customer 52,2,396.55,793.1,90.81
+2021-03-04,East,Ohio,Furniture,Bookcases,Product 159,Customer 132,1,409.35,409.35,51.39
+2021-05-03,South,Illinois,Office Supplies,Storage,Product 19,Customer 193,3,14.85,44.55,5.29
+2019-02-05,Central,Ohio,Technology,Phones,Product 25,Customer 168,3,121.13,363.39,41.11
+2019-10-02,East,Ohio,Office Supplies,Paper,Product 224,Customer 103,1,281.94,281.94,16.47
+2020-11-22,South,Ohio,Technology,Accessories,Product 96,Customer 128,1,210.96,210.96,11.4
+2019-11-19,Central,Illinois,Technology,Accessories,Product 43,Customer 187,2,80.57,161.14,26.91
+2019-04-05,South,New York,Office Supplies,Binders,Product 280,Customer 76,1,146.75,146.75,16.96
+2020-08-12,East,Ohio,Office Supplies,Binders,Product 152,Customer 79,6,183.9,1103.4,64.61
+2019-04-15,South,New York,Office Supplies,Storage,Product 228,Customer 90,3,267.16,801.48,60.41
+2021-10-30,Central,Pennsylvania,Office Supplies,Binders,Product 141,Customer 164,5,81.83,409.15,10.54
+2020-11-11,South,Ohio,Furniture,Bookcases,Product 263,Customer 192,2,106.87,213.74,45.87
+2020-01-20,East,New York,Technology,Phones,Product 225,Customer 9,3,184.22,552.66,72.63
+2018-02-07,West,Ohio,Furniture,Bookcases,Product 186,Customer 99,5,33.78,168.9,25.52
+2018-08-18,West,Georgia,Technology,Phones,Product 190,Customer 96,2,140.2,280.4,31.35
+2021-10-20,West,Ohio,Office Supplies,Binders,Product 204,Customer 81,2,184.11,368.22,42.86
+2019-07-17,West,Texas,Technology,Accessories,Product 14,Customer 189,5,155.74,778.7,119.33
+2019-03-14,South,Texas,Furniture,Chairs,Product 135,Customer 199,4,242.02,968.08,129.75
+2021-07-30,South,Florida,Office Supplies,Storage,Product 147,Customer 178,5,64.14,320.7,30.84
+2018-01-27,East,New York,Office Supplies,Binders,Product 38,Customer 116,3,101.94,305.82,23.77
+2018-08-14,South,Texas,Furniture,Tables,Product 164,Customer 171,6,374.87,2249.22,456.35
+2021-07-24,East,Illinois,Office Supplies,Storage,Product 154,Customer 41,1,169.33,169.33,18.35
+2020-03-08,West,Ohio,Technology,Computers,Product 261,Customer 58,4,207.19,828.76,115.53
+2018-10-11,West,Florida,Furniture,Bookcases,Product 253,Customer 7,3,141.72,425.16,45.88
+2020-05-28,Central,Georgia,Office Supplies,Storage,Product 283,Customer 34,3,342.97,1028.91,50.89
+2020-08-17,East,Illinois,Technology,Phones,Product 204,Customer 184,1,286.96,286.96,41.87
+2019-03-29,South,Pennsylvania,Technology,Accessories,Product 295,Customer 19,3,330.06,990.18,134.28
+2020-10-16,East,Georgia,Furniture,Chairs,Product 239,Customer 175,4,313.14,1252.56,172.88
+2020-03-26,West,New York,Technology,Accessories,Product 67,Customer 111,1,56.04,56.04,3.28
+2019-10-21,East,New York,Technology,Phones,Product 156,Customer 43,2,54.88,109.76,17.02
+2019-07-01,West,Ohio,Furniture,Chairs,Product 266,Customer 73,2,204.53,409.06,44.15
+2021-04-30,West,Illinois,Furniture,Chairs,Product 65,Customer 161,1,291.29,291.29,40.81
+2020-12-08,East,New York,Office Supplies,Storage,Product 298,Customer 40,3,175.8,527.4,26.12
+2018-01-17,Central,California,Furniture,Tables,Product 15,Customer 21,2,93.56,187.12,35.28
+2021-04-10,Central,Florida,Furniture,Tables,Product 293,Customer 107,4,31.12,124.48,20.23
+2021-05-28,East,Georgia,Technology,Computers,Product 280,Customer 75,5,190.12,950.6,157.35
+2018-06-07,South,Florida,Technology,Accessories,Product 208,Customer 77,3,112.66,337.98,46.89
+2019-04-22,East,New York,Office Supplies,Binders,Product 226,Customer 107,4,228.36,913.44,68.74
+2020-12-05,West,Ohio,Office Supplies,Paper,Product 74,Customer 81,2,89.18,178.36,12.43
+2021-10-28,Central,Pennsylvania,Technology,Accessories,Product 67,Customer 195,2,343.49,686.98,90.57
+2019-06-02,East,Ohio,Office Supplies,Storage,Product 124,Customer 120,1,76.64,76.64,1.53
+2018-04-09,South,Florida,Furniture,Chairs,Product 73,Customer 25,2,368.15,736.3,76.71
+2020-11-26,South,Pennsylvania,Furniture,Chairs,Product 128,Customer 41,2,323.76,647.52,71.62
+2018-10-07,Central,Florida,Office Supplies,Storage,Product 82,Customer 128,1,69.93,69.93,3.92
+2021-10-04,South,Illinois,Technology,Accessories,Product 255,Customer 6,3,249.38,748.14,79.6
+2019-05-12,South,Florida,Furniture,Chairs,Product 111,Customer 150,4,229.04,916.16,155.68
+2018-10-29,East,Illinois,Office Supplies,Binders,Product 254,Customer 153,3,278.34,835.02,72.34
+2018-06-30,South,Illinois,Technology,Computers,Product 275,Customer 3,6,87.54,525.24,79.65
+2019-08-30,West,Illinois,Furniture,Chairs,Product 188,Customer 196,2,261.19,522.38,73.17
+2021-01-27,East,Pennsylvania,Office Supplies,Paper,Product 27,Customer 146,3,181.25,543.75,30.92
+2019-12-01,Central,Illinois,Technology,Phones,Product 38,Customer 99,2,142.01,284.02,44.56
+2020-09-19,Central,Texas,Technology,Accessories,Product 66,Customer 25,3,427.87,1283.61,142.99
+2021-02-13,Central,Ohio,Office Supplies,Paper,Product 74,Customer 51,3,33.06,99.18,3.34
+2018-07-10,South,California,Technology,Computers,Product 24,Customer 10,4,332.68,1330.72,134.89
+2018-09-10,Central,Georgia,Furniture,Tables,Product 266,Customer 117,3,68.23,204.69,14.18
+2020-09-07,West,Ohio,Furniture,Tables,Product 164,Customer 42,1,11.88,11.88,1.69
+2020-07-16,Central,Ohio,Office Supplies,Storage,Product 260,Customer 131,3,28.8,86.4,1.89
+2021-03-30,Central,Georgia,Technology,Accessories,Product 9,Customer 95,1,39.93,39.93,4.14
+2021-07-03,East,Pennsylvania,Office Supplies,Storage,Product 299,Customer 79,3,188.39,565.17,37.53
+2021-09-08,East,Georgia,Technology,Computers,Product 136,Customer 168,4,212.25,849.0,127.88
+2018-05-08,West,California,Technology,Computers,Product 299,Customer 123,4,174.35,697.4,58.95
+2018-01-18,South,New York,Furniture,Tables,Product 125,Customer 9,1,228.84,228.84,24.47
+2019-07-20,East,Florida,Technology,Computers,Product 10,Customer 113,4,234.71,938.84,150.33
+2019-07-24,West,Pennsylvania,Office Supplies,Paper,Product 105,Customer 106,1,207.63,207.63,22.81
+2021-09-08,South,California,Technology,Computers,Product 71,Customer 133,4,150.63,602.52,48.0
+2019-11-17,Central,Georgia,Furniture,Tables,Product 270,Customer 97,2,173.06,346.12,62.16
+2019-09-18,South,Ohio,Office Supplies,Binders,Product 280,Customer 91,2,280.56,561.12,15.46
+2021-08-04,Central,Georgia,Technology,Computers,Product 99,Customer 64,2,217.74,435.48,32.86
+2020-05-03,Central,Florida,Office Supplies,Storage,Product 153,Customer 198,2,258.99,517.98,17.97
+2020-08-19,West,Georgia,Office Supplies,Storage,Product 163,Customer 123,4,411.95,1647.8,75.78
+2018-06-04,Central,Illinois,Office Supplies,Storage,Product 63,Customer 147,3,348.1,1044.3,94.79
+2019-05-05,South,Pennsylvania,Technology,Computers,Product 177,Customer 198,1,198.61,198.61,13.73
+2021-11-10,East,Illinois,Furniture,Chairs,Product 41,Customer 89,1,74.73,74.73,6.09
+2020-02-24,Central,Georgia,Office Supplies,Storage,Product 110,Customer 52,3,513.43,1540.29,107.91
+2021-02-01,Central,New York,Technology,Accessories,Product 56,Customer 158,2,336.23,672.46,73.81
+2021-11-17,West,Florida,Technology,Computers,Product 26,Customer 172,3,117.35,352.05,25.19
+2018-09-03,West,California,Technology,Phones,Product 52,Customer 106,2,145.61,291.22,50.93
+2021-04-14,South,Texas,Office Supplies,Storage,Product 71,Customer 2,4,288.28,1153.12,136.2
+2020-11-28,South,Georgia,Technology,Phones,Product 245,Customer 167,3,102.5,307.5,40.25
+2020-01-29,Central,Illinois,Furniture,Chairs,Product 31,Customer 197,4,223.56,894.24,188.68
+2019-06-22,West,California,Furniture,Tables,Product 90,Customer 107,5,470.65,2353.25,234.32
+2020-07-09,South,Georgia,Furniture,Bookcases,Product 96,Customer 192,3,171.36,514.08,77.32
+2019-02-12,East,Illinois,Office Supplies,Binders,Product 291,Customer 155,3,12.44,37.32,1.95
+2019-06-09,Central,Georgia,Furniture,Chairs,Product 279,Customer 135,3,290.68,872.04,112.14
+2020-04-07,South,Illinois,Office Supplies,Binders,Product 99,Customer 29,1,514.96,514.96,16.4
+2020-06-21,South,Illinois,Office Supplies,Binders,Product 96,Customer 4,2,162.95,325.9,36.49
+2018-02-05,Central,Florida,Technology,Accessories,Product 90,Customer 157,2,112.59,225.18,22.75
+2019-11-16,South,Ohio,Technology,Accessories,Product 45,Customer 103,6,408.2,2449.2,202.38
+2018-01-20,West,New York,Technology,Phones,Product 245,Customer 83,3,103.49,310.47,52.58
+2018-11-17,Central,Pennsylvania,Furniture,Bookcases,Product 121,Customer 115,1,110.34,110.34,15.55
+2019-05-27,Central,California,Office Supplies,Paper,Product 134,Customer 168,2,138.94,277.88,31.97
+2019-02-04,West,California,Office Supplies,Storage,Product 61,Customer 120,4,302.95,1211.8,116.18
+2019-10-16,South,Illinois,Office Supplies,Binders,Product 61,Customer 164,2,171.63,343.26,33.65
+2020-08-29,West,Florida,Office Supplies,Paper,Product 69,Customer 123,3,338.25,1014.75,80.28
+2019-04-16,Central,Pennsylvania,Furniture,Chairs,Product 282,Customer 121,2,145.07,290.14,20.71
+2021-03-12,West,Florida,Technology,Computers,Product 42,Customer 135,1,276.58,276.58,47.66
+2021-01-20,Central,Texas,Office Supplies,Storage,Product 289,Customer 29,5,355.56,1777.8,151.94
+2021-10-09,West,New York,Furniture,Tables,Product 85,Customer 84,2,311.09,622.18,91.0
+2020-04-13,East,Florida,Technology,Accessories,Product 299,Customer 126,2,313.54,627.08,35.81
+2019-12-28,South,California,Furniture,Tables,Product 233,Customer 34,3,183.76,551.28,59.89
+2020-05-03,South,California,Technology,Accessories,Product 287,Customer 119,2,311.91,623.82,91.36
+2018-02-20,East,Pennsylvania,Technology,Accessories,Product 131,Customer 1,3,37.68,113.04,10.43
+2019-07-29,East,California,Technology,Phones,Product 217,Customer 89,3,327.51,982.53,152.16
+2021-04-28,East,Texas,Technology,Phones,Product 242,Customer 9,5,172.27,861.35,51.85
+2021-02-22,West,New York,Office Supplies,Paper,Product 216,Customer 96,3,262.76,788.28,90.83
+2018-05-30,South,Pennsylvania,Office Supplies,Paper,Product 42,Customer 175,1,410.24,410.24,19.09
+2018-11-10,West,Ohio,Technology,Computers,Product 61,Customer 46,3,152.4,457.2,53.4
+2019-07-24,West,Florida,Technology,Accessories,Product 2,Customer 194,5,247.53,1237.65,176.81
+2021-09-27,South,Pennsylvania,Furniture,Chairs,Product 273,Customer 98,6,119.61,717.66,82.71
+2018-11-01,South,Ohio,Furniture,Bookcases,Product 80,Customer 71,6,281.0,1686.0,356.65
+2019-11-13,East,California,Furniture,Tables,Product 215,Customer 158,3,304.33,912.99,110.93
+2020-04-17,West,Texas,Furniture,Bookcases,Product 52,Customer 153,1,327.37,327.37,63.59
+2020-12-13,East,Florida,Furniture,Chairs,Product 23,Customer 103,1,27.68,27.68,4.78
+2020-09-29,West,California,Office Supplies,Binders,Product 72,Customer 129,4,146.45,585.8,41.29
+2019-03-20,Central,Ohio,Office Supplies,Binders,Product 122,Customer 78,3,236.55,709.65,42.33
+2019-09-05,West,Pennsylvania,Furniture,Tables,Product 154,Customer 71,1,408.01,408.01,80.97
+2020-09-19,West,Pennsylvania,Furniture,Tables,Product 285,Customer 127,2,304.02,608.04,101.93
+2018-09-21,South,Ohio,Furniture,Chairs,Product 214,Customer 105,3,141.2,423.6,64.17
+2020-12-12,South,New York,Furniture,Chairs,Product 276,Customer 122,3,144.61,433.83,64.13
+2020-09-30,Central,New York,Furniture,Bookcases,Product 238,Customer 15,2,221.51,443.02,51.6
+2018-01-05,South,New York,Technology,Accessories,Product 199,Customer 63,4,129.63,518.52,72.13
+2021-01-31,Central,Texas,Office Supplies,Binders,Product 231,Customer 95,2,56.1,112.2,6.44
+2021-05-04,West,California,Furniture,Tables,Product 138,Customer 97,5,428.05,2140.25,163.13
+2020-02-13,East,Texas,Technology,Computers,Product 97,Customer 195,2,135.78,271.56,28.83
+2020-05-26,West,Georgia,Technology,Computers,Product 107,Customer 86,2,10.75,21.5,3.79
+2020-09-18,West,Florida,Office Supplies,Binders,Product 61,Customer 192,1,211.62,211.62,12.77
+2020-06-02,West,Pennsylvania,Office Supplies,Binders,Product 123,Customer 142,4,24.48,97.92,3.97
+2021-10-05,South,Georgia,Office Supplies,Paper,Product 274,Customer 167,2,102.5,205.0,9.99
+2018-02-16,Central,Ohio,Office Supplies,Paper,Product 263,Customer 128,4,118.0,472.0,37.71
+2020-05-16,South,Ohio,Office Supplies,Binders,Product 105,Customer 95,3,159.25,477.75,10.28
+2020-04-02,East,Florida,Office Supplies,Paper,Product 75,Customer 5,4,36.25,145.0,6.83
+2020-07-24,South,Illinois,Office Supplies,Storage,Product 79,Customer 51,4,338.91,1355.64,48.1
+2019-10-18,South,Florida,Office Supplies,Binders,Product 256,Customer 141,4,449.65,1798.6,158.3
+2018-09-26,Central,Illinois,Technology,Computers,Product 251,Customer 186,2,318.71,637.42,80.17
+2019-01-05,South,Georgia,Technology,Computers,Product 87,Customer 188,2,193.53,387.06,61.61
+2019-09-28,West,Georgia,Office Supplies,Binders,Product 95,Customer 139,2,274.62,549.24,64.65
+2021-02-03,East,Texas,Technology,Phones,Product 25,Customer 196,1,206.47,206.47,12.81
+2019-10-19,West,Florida,Furniture,Chairs,Product 35,Customer 182,4,173.85,695.4,90.06
+2018-04-30,West,Georgia,Furniture,Bookcases,Product 192,Customer 16,2,462.44,924.88,149.86
+2020-04-10,South,Georgia,Technology,Computers,Product 9,Customer 2,3,417.22,1251.66,95.01
+2020-12-17,South,California,Technology,Computers,Product 9,Customer 136,3,92.44,277.32,23.63
+2021-10-01,Central,California,Technology,Accessories,Product 258,Customer 179,2,106.42,212.84,23.34
+2020-01-11,West,Texas,Technology,Accessories,Product 50,Customer 135,4,284.95,1139.8,195.19
+2018-04-27,West,Illinois,Furniture,Bookcases,Product 182,Customer 69,2,270.8,541.6,85.94
+2020-03-01,Central,Pennsylvania,Office Supplies,Binders,Product 236,Customer 145,4,302.5,1210.0,94.92
+2021-02-24,West,Illinois,Furniture,Tables,Product 42,Customer 168,3,168.6,505.8,102.81
+2021-11-17,East,Pennsylvania,Technology,Phones,Product 195,Customer 97,5,119.12,595.6,64.05
+2020-10-09,East,California,Technology,Accessories,Product 88,Customer 22,3,467.91,1403.73,220.69
+2020-12-17,Central,Texas,Office Supplies,Paper,Product 271,Customer 11,2,96.44,192.88,13.33
+2019-09-26,South,Illinois,Furniture,Bookcases,Product 24,Customer 20,2,200.61,401.22,73.15
+2019-05-28,East,New York,Technology,Accessories,Product 162,Customer 5,3,168.16,504.48,29.85
+2020-03-12,West,Pennsylvania,Furniture,Tables,Product 40,Customer 77,2,158.04,316.08,63.55
+2021-01-24,West,Pennsylvania,Furniture,Tables,Product 277,Customer 85,3,48.83,146.49,14.65
+2021-02-15,West,Texas,Office Supplies,Storage,Product 257,Customer 191,3,32.44,97.32,5.39
+2019-07-14,East,Pennsylvania,Office Supplies,Binders,Product 119,Customer 20,6,212.88,1277.28,145.75
+2019-05-03,South,Ohio,Office Supplies,Storage,Product 16,Customer 163,2,132.9,265.8,15.75
+2021-06-14,South,Florida,Office Supplies,Paper,Product 183,Customer 142,3,262.65,787.95,81.78
+2020-06-15,West,Pennsylvania,Office Supplies,Paper,Product 44,Customer 198,5,327.05,1635.25,142.86
+2021-07-19,West,Texas,Technology,Accessories,Product 43,Customer 69,2,147.39,294.78,21.07
+2021-04-27,West,Pennsylvania,Furniture,Chairs,Product 163,Customer 93,1,155.74,155.74,27.25
+2019-12-05,East,Illinois,Furniture,Bookcases,Product 228,Customer 93,3,93.56,280.68,21.57
+2019-08-04,West,Texas,Office Supplies,Binders,Product 96,Customer 111,2,11.22,22.44,1.81
+2020-02-29,South,Texas,Office Supplies,Storage,Product 14,Customer 23,2,6.64,13.28,0.56
+2020-05-10,East,Ohio,Office Supplies,Storage,Product 198,Customer 4,5,115.28,576.4,42.71
+2018-09-04,South,Texas,Office Supplies,Paper,Product 287,Customer 63,3,195.36,586.08,62.74
+2021-01-04,West,Pennsylvania,Technology,Computers,Product 87,Customer 36,3,210.51,631.53,81.3
+2018-06-03,Central,Georgia,Office Supplies,Paper,Product 75,Customer 17,1,65.7,65.7,5.86
+2021-12-29,Central,Pennsylvania,Furniture,Chairs,Product 154,Customer 124,2,138.78,277.56,56.43
+2020-09-23,Central,Florida,Furniture,Chairs,Product 254,Customer 153,2,155.05,310.1,57.94
+2021-01-14,South,Texas,Technology,Phones,Product 70,Customer 78,1,202.47,202.47,22.61
+2019-11-28,Central,Pennsylvania,Furniture,Chairs,Product 169,Customer 113,4,386.67,1546.68,296.07
+2021-08-01,West,Illinois,Office Supplies,Paper,Product 165,Customer 155,4,219.8,879.2,57.26
+2021-05-28,South,Ohio,Technology,Phones,Product 91,Customer 102,4,182.31,729.24,112.64
+2020-12-28,South,Florida,Office Supplies,Paper,Product 167,Customer 97,3,95.27,285.81,30.79
+2020-12-06,Central,Texas,Office Supplies,Paper,Product 289,Customer 52,4,108.99,435.96,25.09
+2020-10-05,West,California,Technology,Computers,Product 237,Customer 182,5,241.69,1208.45,95.0
+2018-04-04,Central,Texas,Furniture,Chairs,Product 210,Customer 173,2,171.98,343.96,46.19
+2020-08-15,Central,Florida,Office Supplies,Binders,Product 130,Customer 169,4,107.36,429.44,17.94
+2020-10-08,South,Pennsylvania,Furniture,Tables,Product 38,Customer 115,3,289.82,869.46,128.46
+2019-03-29,South,Pennsylvania,Technology,Accessories,Product 279,Customer 10,1,310.25,310.25,46.43
+2021-05-12,East,Texas,Office Supplies,Storage,Product 128,Customer 169,6,361.14,2166.84,204.17
+2020-06-30,West,California,Technology,Accessories,Product 289,Customer 166,2,438.93,877.86,145.51
+2018-08-06,South,Ohio,Technology,Computers,Product 221,Customer 28,7,55.12,385.84,43.06
+2019-04-19,Central,Florida,Furniture,Bookcases,Product 262,Customer 192,3,259.69,779.07,85.86
+2019-03-08,West,Georgia,Technology,Computers,Product 192,Customer 101,2,337.6,675.2,78.27
+2018-12-07,West,Ohio,Office Supplies,Storage,Product 13,Customer 124,2,176.49,352.98,31.63
+2019-07-05,South,Texas,Furniture,Chairs,Product 60,Customer 187,5,36.21,181.05,38.07
+2021-08-05,Central,Ohio,Furniture,Chairs,Product 234,Customer 53,3,333.54,1000.62,90.6
+2021-07-01,Central,Georgia,Technology,Accessories,Product 50,Customer 113,3,337.23,1011.69,157.77
+2018-12-23,South,Ohio,Technology,Computers,Product 35,Customer 77,3,25.119999999999997,75.36,4.63
+2018-01-23,East,California,Furniture,Tables,Product 176,Customer 166,3,252.45,757.35,50.16
+2019-06-06,West,Florida,Furniture,Tables,Product 265,Customer 45,5,34.72,173.6,35.44
+2021-01-28,Central,Pennsylvania,Technology,Phones,Product 237,Customer 60,5,323.52,1617.6,261.31
+2020-03-12,West,New York,Office Supplies,Storage,Product 222,Customer 102,3,291.87,875.61,53.52
+2021-04-18,West,Georgia,Furniture,Tables,Product 220,Customer 100,1,194.1,194.1,35.99
+2021-05-31,West,Florida,Furniture,Tables,Product 143,Customer 193,3,179.83,539.49,52.4
+2020-02-01,East,New York,Technology,Phones,Product 188,Customer 84,1,303.31,303.31,45.22
+2019-03-18,East,Illinois,Furniture,Chairs,Product 251,Customer 136,1,399.34,399.34,77.45
+2020-02-08,South,Pennsylvania,Technology,Accessories,Product 59,Customer 90,5,231.73,1158.65,171.91
+2020-10-12,West,Illinois,Office Supplies,Paper,Product 44,Customer 173,3,203.59,610.77,26.19
+2021-09-10,East,Florida,Furniture,Chairs,Product 157,Customer 30,5,293.83,1469.15,227.58
+2019-05-31,West,Pennsylvania,Furniture,Chairs,Product 215,Customer 153,1,332.78,332.78,44.18
+2020-11-05,South,Pennsylvania,Furniture,Tables,Product 96,Customer 125,5,494.39,2471.95,424.04
+2020-03-02,West,New York,Technology,Computers,Product 251,Customer 74,3,210.55,631.65,83.8
+2018-12-02,Central,Georgia,Furniture,Bookcases,Product 28,Customer 92,2,140.34,280.68,46.83
+2018-09-15,West,Florida,Furniture,Chairs,Product 197,Customer 144,3,472.99,1418.97,262.02
+2019-05-12,South,Pennsylvania,Technology,Computers,Product 252,Customer 107,7,44.52,311.64,38.78
+2020-06-14,South,New York,Technology,Accessories,Product 43,Customer 145,4,163.12,652.48,62.73
+2018-06-09,Central,California,Furniture,Bookcases,Product 141,Customer 58,1,188.91,188.91,13.89
+2020-05-01,West,Georgia,Technology,Accessories,Product 290,Customer 191,5,142.25,711.25,115.36
+2019-11-21,East,Texas,Office Supplies,Storage,Product 138,Customer 199,3,334.3,1002.9,120.07
+2019-01-15,East,Georgia,Technology,Accessories,Product 280,Customer 56,1,115.26,115.26,19.21
+2020-08-14,West,Illinois,Office Supplies,Binders,Product 17,Customer 116,5,122.54,612.7,72.01
+2019-11-22,East,Georgia,Office Supplies,Paper,Product 61,Customer 199,4,170.53,682.12,39.94
+2021-12-21,Central,Pennsylvania,Furniture,Bookcases,Product 85,Customer 158,1,101.06,101.06,13.65
+2021-07-15,West,California,Furniture,Bookcases,Product 292,Customer 90,2,94.27,188.54,16.37
+2021-12-11,West,Ohio,Technology,Accessories,Product 150,Customer 75,3,200.74,602.22,51.9
+2021-04-06,East,New York,Technology,Accessories,Product 211,Customer 16,3,281.92,845.76,67.85
+2020-12-02,West,New York,Office Supplies,Storage,Product 128,Customer 38,1,84.5,84.5,7.39
+2018-10-12,West,Pennsylvania,Technology,Accessories,Product 251,Customer 37,1,15.58,15.58,1.21
+2019-02-01,Central,Pennsylvania,Technology,Computers,Product 193,Customer 116,2,342.18,684.36,48.0
+2018-01-12,East,Pennsylvania,Furniture,Tables,Product 264,Customer 192,1,142.96,142.96,19.66
+2021-08-18,Central,Georgia,Office Supplies,Storage,Product 250,Customer 84,4,227.58,910.32,31.32
+2021-06-30,East,Georgia,Technology,Phones,Product 184,Customer 17,3,613.96,1841.88,111.79
+2019-05-14,West,Pennsylvania,Technology,Accessories,Product 109,Customer 127,3,192.49,577.47,63.29
+2020-01-24,Central,Ohio,Office Supplies,Paper,Product 281,Customer 148,6,104.67,628.02,46.35
+2018-02-04,South,Ohio,Furniture,Tables,Product 25,Customer 12,5,455.4,2277.0,316.07
+2019-12-28,South,California,Furniture,Tables,Product 64,Customer 41,4,188.79,755.16,94.46
+2020-04-28,East,Pennsylvania,Office Supplies,Paper,Product 104,Customer 177,3,163.49,490.47,56.47
+2018-03-31,Central,New York,Furniture,Tables,Product 141,Customer 24,2,155.02,310.04,47.34
+2020-02-15,Central,Texas,Technology,Accessories,Product 191,Customer 171,3,124.5,373.5,50.8
+2019-08-28,East,Pennsylvania,Technology,Phones,Product 157,Customer 186,2,339.57,679.14,50.31
+2020-08-27,South,Texas,Technology,Phones,Product 49,Customer 1,2,276.3,552.6,48.15
+2020-10-18,East,New York,Furniture,Chairs,Product 116,Customer 133,4,135.44,541.76,64.97
+2019-02-22,East,California,Technology,Accessories,Product 176,Customer 31,3,386.96,1160.88,178.16
+2018-04-25,West,Georgia,Office Supplies,Storage,Product 37,Customer 59,2,229.12,458.24,19.27
+2019-09-09,East,Texas,Office Supplies,Binders,Product 161,Customer 95,3,244.43,733.29,60.67
+2021-05-04,South,New York,Office Supplies,Binders,Product 74,Customer 18,2,256.28,512.56,33.74
+2020-04-05,East,New York,Technology,Computers,Product 226,Customer 90,2,334.37,668.74,36.92
+2021-01-03,West,Pennsylvania,Technology,Phones,Product 227,Customer 56,2,205.9,411.8,33.34
+2019-02-17,West,Texas,Furniture,Bookcases,Product 197,Customer 90,5,212.13,1060.65,164.94
+2021-10-31,West,Florida,Office Supplies,Paper,Product 142,Customer 166,5,125.04,625.2,14.41
+2021-12-14,Central,California,Furniture,Bookcases,Product 155,Customer 53,2,561.51,1123.02,231.0
+2019-12-30,West,Pennsylvania,Technology,Computers,Product 152,Customer 166,3,243.22,729.66,39.79
+2021-07-24,South,Pennsylvania,Furniture,Bookcases,Product 58,Customer 62,4,193.17,772.68,75.72
+2020-10-17,East,California,Office Supplies,Storage,Product 185,Customer 82,1,136.36,136.36,12.61
+2020-01-31,South,Ohio,Furniture,Chairs,Product 280,Customer 175,1,27.58,27.58,2.42
+2019-11-07,East,California,Furniture,Chairs,Product 35,Customer 4,3,312.59,937.77,168.91
+2021-11-18,East,California,Office Supplies,Binders,Product 204,Customer 130,1,90.36,90.36,7.93
+2019-04-02,South,Pennsylvania,Office Supplies,Storage,Product 206,Customer 22,4,313.69,1254.76,27.5
+2020-07-08,West,Illinois,Technology,Computers,Product 43,Customer 80,4,180.8,723.2,126.56
+2018-07-11,West,New York,Furniture,Tables,Product 275,Customer 84,4,190.37,761.48,128.36
+2020-01-09,East,Illinois,Office Supplies,Storage,Product 224,Customer 187,6,331.41,1988.46,236.65
+2021-01-27,West,Texas,Furniture,Bookcases,Product 223,Customer 30,2,420.9,841.8,61.14
+2020-09-04,East,Illinois,Office Supplies,Storage,Product 90,Customer 31,2,349.49,698.98,79.37
+2020-10-05,West,California,Furniture,Tables,Product 84,Customer 128,2,130.03,260.06,54.24
+2018-04-06,Central,New York,Office Supplies,Storage,Product 191,Customer 33,1,35.69,35.69,4.17
+2019-10-25,East,California,Technology,Accessories,Product 172,Customer 110,3,254.76,764.28,85.01
+2021-04-28,East,Illinois,Office Supplies,Storage,Product 296,Customer 161,7,295.32,2067.24,126.35
+2018-02-06,South,Ohio,Furniture,Chairs,Product 29,Customer 128,5,32.39,161.95,27.62
+2021-10-24,Central,New York,Technology,Phones,Product 131,Customer 198,2,130.65,261.3,27.67
+2018-10-06,East,Florida,Furniture,Tables,Product 261,Customer 1,2,41.52,83.04,14.75
+2018-08-05,West,California,Furniture,Bookcases,Product 242,Customer 94,3,317.05,951.15,123.09
+2020-05-16,West,California,Office Supplies,Binders,Product 284,Customer 183,2,43.72,87.44,6.53
+2020-05-22,South,Florida,Technology,Computers,Product 165,Customer 64,6,496.41,2978.46,496.78
+2021-07-20,Central,Illinois,Office Supplies,Storage,Product 40,Customer 147,2,321.48,642.96,13.55
+2018-03-03,East,New York,Office Supplies,Binders,Product 115,Customer 133,3,30.47,91.41,2.91
+2019-08-19,East,Georgia,Furniture,Chairs,Product 145,Customer 199,3,561.75,1685.25,261.51
+2019-12-30,East,Georgia,Office Supplies,Paper,Product 5,Customer 95,2,263.5,527.0,15.98
+2021-09-27,Central,Florida,Furniture,Chairs,Product 238,Customer 95,2,512.11,1024.22,110.02
+2019-02-01,West,Florida,Technology,Accessories,Product 78,Customer 2,6,145.39,872.34,49.6
+2019-11-30,West,Ohio,Office Supplies,Binders,Product 5,Customer 86,3,178.09,534.27,43.49
+2020-11-08,South,Illinois,Furniture,Tables,Product 54,Customer 53,3,264.43,793.29,108.19
+2018-06-26,South,Georgia,Technology,Phones,Product 31,Customer 37,2,275.01,550.02,85.11
+2019-01-31,East,California,Technology,Accessories,Product 119,Customer 134,2,199.76,399.52,45.02
+2019-03-21,Central,Georgia,Office Supplies,Storage,Product 44,Customer 149,3,72.29,216.87,21.87
+2021-06-10,West,Pennsylvania,Furniture,Tables,Product 39,Customer 152,4,228.56,914.24,132.61
+2018-03-17,South,New York,Technology,Phones,Product 122,Customer 75,1,277.38,277.38,31.02
+2018-09-22,South,Ohio,Office Supplies,Paper,Product 163,Customer 116,2,224.09,448.18,34.16
+2019-03-31,East,Florida,Office Supplies,Binders,Product 70,Customer 200,2,208.0,416.0,25.69
+2019-12-19,West,Texas,Technology,Phones,Product 85,Customer 116,1,301.53,301.53,41.02
+2020-01-05,South,Texas,Office Supplies,Paper,Product 275,Customer 92,1,223.55,223.55,12.4
+2021-11-08,Central,Georgia,Furniture,Chairs,Product 136,Customer 31,5,5.75,28.75,2.21
+2020-04-30,Central,California,Furniture,Bookcases,Product 111,Customer 84,3,93.58,280.74,46.41
+2021-10-22,West,Ohio,Furniture,Bookcases,Product 203,Customer 132,1,19.68,19.68,1.67
+2018-05-24,Central,Illinois,Furniture,Tables,Product 90,Customer 8,2,140.65,281.3,35.74
+2020-06-03,West,Texas,Office Supplies,Paper,Product 237,Customer 27,3,202.14,606.42,56.49
+2020-12-28,East,California,Furniture,Bookcases,Product 114,Customer 34,6,36.45,218.7,35.16
+2021-01-27,Central,Texas,Furniture,Chairs,Product 299,Customer 151,4,443.96,1775.84,340.81
+2019-01-31,East,Texas,Office Supplies,Binders,Product 102,Customer 166,2,124.61,249.22,18.45
+2020-11-14,East,Ohio,Office Supplies,Binders,Product 63,Customer 11,4,298.2,1192.8,81.59
+2020-08-05,West,Pennsylvania,Office Supplies,Binders,Product 203,Customer 128,3,129.01,387.03,20.33
+2020-06-09,South,New York,Furniture,Chairs,Product 182,Customer 55,1,426.15,426.15,49.15
+2021-03-20,Central,Georgia,Furniture,Chairs,Product 77,Customer 9,6,96.18,577.08,126.06
+2021-03-13,West,Illinois,Technology,Computers,Product 256,Customer 106,1,457.42,457.42,63.79
+2019-07-23,East,Texas,Technology,Accessories,Product 144,Customer 99,1,370.59,370.59,63.74
+2020-11-28,West,Florida,Furniture,Chairs,Product 279,Customer 5,2,92.75,185.5,27.35
+2018-04-19,Central,Georgia,Office Supplies,Storage,Product 279,Customer 125,2,45.71,91.42,3.39
+2020-12-01,Central,Pennsylvania,Office Supplies,Storage,Product 139,Customer 47,4,73.93,295.72,6.41
+2021-04-24,West,California,Furniture,Chairs,Product 144,Customer 15,3,166.29,498.87,48.59
+2020-07-23,Central,Florida,Office Supplies,Storage,Product 82,Customer 26,1,143.95,143.95,15.38
+2019-02-02,West,Illinois,Furniture,Tables,Product 274,Customer 189,3,123.91,371.73,24.65
+2021-05-31,South,Ohio,Furniture,Bookcases,Product 89,Customer 46,3,172.64,517.92,96.32
+2019-09-26,Central,Ohio,Furniture,Tables,Product 15,Customer 181,2,204.66,409.32,63.09
+2021-03-02,West,Florida,Technology,Accessories,Product 253,Customer 139,4,57.07,228.28,38.25
+2021-04-01,South,California,Office Supplies,Binders,Product 47,Customer 15,3,340.16,1020.48,63.89
+2021-05-23,West,California,Furniture,Tables,Product 270,Customer 123,4,183.4,733.6,83.63
+2020-01-03,West,New York,Furniture,Chairs,Product 175,Customer 184,2,65.5,131.0,12.29
+2018-08-23,East,California,Furniture,Chairs,Product 76,Customer 151,2,236.05,472.1,53.59
+2019-10-20,East,Ohio,Technology,Phones,Product 38,Customer 96,3,153.78,461.34,57.37
+2020-01-21,South,Texas,Technology,Computers,Product 173,Customer 78,3,141.14,423.42,41.05
+2019-08-11,West,Pennsylvania,Office Supplies,Binders,Product 250,Customer 167,3,95.81,287.43,6.75
+2020-10-29,Central,Florida,Office Supplies,Binders,Product 90,Customer 97,3,2.43,7.29,0.79
+2021-01-02,Central,New York,Office Supplies,Storage,Product 91,Customer 187,3,316.4,949.2,58.02
+2020-08-11,South,California,Furniture,Tables,Product 94,Customer 155,3,346.76,1040.28,128.49
+2019-05-07,West,Texas,Office Supplies,Storage,Product 255,Customer 37,2,278.32,556.64,31.2
+2020-07-01,East,Florida,Office Supplies,Storage,Product 178,Customer 82,3,290.78,872.34,67.85
+2021-06-30,East,Ohio,Furniture,Tables,Product 229,Customer 3,3,367.31,1101.93,175.32
+2021-06-07,West,Texas,Office Supplies,Binders,Product 180,Customer 66,3,371.69,1115.07,44.77
+2021-04-12,East,California,Furniture,Tables,Product 198,Customer 113,6,231.46,1388.76,265.17
+2021-04-06,West,Pennsylvania,Technology,Accessories,Product 253,Customer 97,1,67.15,67.15,10.04
+2018-06-19,South,Texas,Office Supplies,Storage,Product 246,Customer 148,3,98.45,295.35,9.63
+2021-11-17,West,New York,Technology,Computers,Product 232,Customer 19,5,460.08,2300.4,319.13
+2020-08-03,East,Ohio,Furniture,Chairs,Product 134,Customer 27,3,428.49,1285.47,235.21
+2020-03-05,West,Pennsylvania,Furniture,Chairs,Product 83,Customer 188,3,405.58,1216.74,115.58
+2019-09-26,East,Ohio,Furniture,Tables,Product 248,Customer 181,1,304.28,304.28,24.63
+2021-05-02,West,Pennsylvania,Furniture,Chairs,Product 81,Customer 14,3,72.97,218.91,29.9
+2018-01-29,West,Florida,Furniture,Chairs,Product 210,Customer 179,4,387.44,1549.76,113.22
+2021-04-03,Central,Illinois,Technology,Computers,Product 153,Customer 61,2,49.37,98.74,11.97
+2021-12-16,South,Georgia,Furniture,Bookcases,Product 79,Customer 14,2,486.71,973.42,161.79
+2018-12-05,South,Texas,Office Supplies,Binders,Product 151,Customer 170,2,227.71,455.42,34.79
+2021-10-20,South,Florida,Technology,Computers,Product 50,Customer 7,2,350.69,701.38,43.26
+2021-09-27,Central,Texas,Furniture,Bookcases,Product 243,Customer 30,4,266.2,1064.8,113.87
+2019-05-15,South,Georgia,Office Supplies,Paper,Product 136,Customer 24,6,90.03,540.18,61.9
+2019-05-26,South,New York,Technology,Computers,Product 190,Customer 98,2,77.84,155.68,21.18
+2021-09-12,South,California,Office Supplies,Binders,Product 135,Customer 113,3,93.17,279.51,25.96
+2018-08-05,West,Illinois,Office Supplies,Paper,Product 289,Customer 16,3,68.25,204.75,6.03
+2021-08-17,East,Texas,Furniture,Tables,Product 177,Customer 139,4,143.3,573.2,71.26
+2021-03-01,West,California,Office Supplies,Storage,Product 199,Customer 134,3,5.37,16.11,0.34
+2020-12-29,South,Florida,Office Supplies,Storage,Product 244,Customer 77,5,86.32,431.6,12.3
+2021-06-29,East,New York,Furniture,Chairs,Product 62,Customer 194,3,8.34,25.02,1.88
+2021-12-09,West,Florida,Office Supplies,Binders,Product 99,Customer 33,2,110.73,221.46,8.35
+2019-03-21,East,Pennsylvania,Furniture,Chairs,Product 104,Customer 161,6,115.71,694.26,75.62
+2020-05-25,Central,Ohio,Furniture,Tables,Product 35,Customer 23,4,352.2,1408.8,114.55
+2021-04-20,South,Ohio,Office Supplies,Storage,Product 142,Customer 134,2,459.81,919.62,82.82
+2018-06-16,South,Texas,Office Supplies,Binders,Product 213,Customer 39,6,305.43,1832.58,41.36
+2018-04-01,East,Texas,Furniture,Tables,Product 289,Customer 200,2,356.79,713.58,65.22
+2019-12-15,Central,Pennsylvania,Furniture,Chairs,Product 136,Customer 99,1,252.47,252.47,54.07
+2018-02-08,South,California,Technology,Accessories,Product 89,Customer 71,1,593.2,593.2,71.41
+2021-02-23,South,California,Office Supplies,Binders,Product 203,Customer 85,1,103.67,103.67,2.66
+2018-06-22,East,Georgia,Technology,Phones,Product 138,Customer 96,1,387.07,387.07,31.12
+2019-10-15,Central,Illinois,Furniture,Chairs,Product 144,Customer 126,3,541.76,1625.28,227.05
+2020-01-24,East,Florida,Technology,Computers,Product 69,Customer 77,3,335.45,1006.35,156.28
+2021-05-28,Central,Illinois,Technology,Accessories,Product 214,Customer 155,4,245.82,983.28,108.75
+2020-12-17,West,Georgia,Technology,Phones,Product 109,Customer 105,2,113.81,227.62,38.35
+2019-04-21,Central,California,Technology,Accessories,Product 264,Customer 41,1,331.34,331.34,30.17
+2019-04-01,South,New York,Furniture,Chairs,Product 269,Customer 146,1,314.93,314.93,35.59
+2020-04-08,West,Florida,Furniture,Bookcases,Product 30,Customer 64,4,351.56,1406.24,177.14
+2020-06-13,East,Ohio,Furniture,Chairs,Product 102,Customer 71,3,264.25,792.75,95.49
+2021-10-16,South,Texas,Office Supplies,Paper,Product 16,Customer 62,1,211.57,211.57,11.41
+2020-10-21,South,New York,Office Supplies,Paper,Product 243,Customer 151,2,109.74,219.48,13.18
+2019-01-22,Central,New York,Technology,Accessories,Product 133,Customer 192,1,107.1,107.1,17.65
+2018-12-14,Central,California,Technology,Phones,Product 198,Customer 13,3,508.92,1526.76,88.53
+2018-07-09,West,Florida,Furniture,Tables,Product 116,Customer 174,5,83.11,415.55,56.68
+2019-05-20,South,California,Furniture,Chairs,Product 5,Customer 122,4,158.03,632.12,54.38
+2021-04-29,West,California,Furniture,Tables,Product 115,Customer 65,3,55.32,165.96,24.62
+2021-10-24,Central,Pennsylvania,Technology,Accessories,Product 193,Customer 90,4,237.73,950.92,57.35
+2021-12-03,West,Georgia,Office Supplies,Paper,Product 155,Customer 174,4,408.61,1634.44,56.14
+2020-04-03,South,Texas,Technology,Computers,Product 4,Customer 131,2,96.55,193.1,33.24
+2020-07-17,Central,Illinois,Technology,Accessories,Product 56,Customer 124,4,235.88,943.52,105.66
+2020-07-22,Central,Ohio,Furniture,Chairs,Product 142,Customer 67,4,283.94,1135.76,75.47
+2021-02-14,Central,Florida,Technology,Computers,Product 77,Customer 133,3,87.97,263.91,45.31
+2018-05-14,South,Ohio,Furniture,Bookcases,Product 72,Customer 185,5,111.51,557.55,45.24
+2018-02-27,South,Illinois,Furniture,Tables,Product 133,Customer 108,3,326.64,979.92,67.35
+2019-11-16,East,Florida,Office Supplies,Paper,Product 176,Customer 186,4,108.9,435.6,44.45
+2019-11-03,South,Ohio,Technology,Phones,Product 260,Customer 77,5,198.42,992.1,156.13
+2018-06-22,West,Illinois,Furniture,Tables,Product 50,Customer 121,4,207.77,831.08,130.33
+2020-03-25,Central,New York,Furniture,Tables,Product 172,Customer 168,3,286.52,859.56,76.99
+2021-03-18,Central,Florida,Furniture,Bookcases,Product 158,Customer 108,1,410.06,410.06,58.94
+2018-03-21,Central,Illinois,Office Supplies,Paper,Product 238,Customer 31,3,283.13,849.39,54.52
+2020-06-04,East,Georgia,Office Supplies,Binders,Product 100,Customer 129,2,128.35,256.7,6.45
+2021-05-21,South,Illinois,Furniture,Tables,Product 212,Customer 14,3,11.73,35.19,4.27
+2018-07-22,West,Ohio,Furniture,Bookcases,Product 210,Customer 146,2,90.85,181.7,12.97
+2020-02-03,Central,New York,Office Supplies,Binders,Product 42,Customer 125,6,201.42,1208.52,36.01
+2021-06-06,West,Ohio,Office Supplies,Storage,Product 30,Customer 2,1,226.29,226.29,19.13
+2021-06-04,West,New York,Office Supplies,Paper,Product 296,Customer 196,1,0.51,0.51,0.06
+2021-11-26,East,New York,Furniture,Chairs,Product 223,Customer 163,3,186.29,558.87,44.56
+2018-02-16,South,Georgia,Office Supplies,Paper,Product 197,Customer 2,2,187.87,375.74,20.97
+2021-06-10,West,Ohio,Furniture,Tables,Product 8,Customer 83,4,346.67,1386.68,100.23
+2021-08-21,East,California,Technology,Phones,Product 128,Customer 58,1,125.85,125.85,17.26
+2021-03-12,Central,New York,Technology,Accessories,Product 53,Customer 99,3,155.8,467.4,43.75
+2021-12-09,Central,New York,Technology,Computers,Product 34,Customer 12,2,200.37,400.74,69.88
+2021-10-28,South,Ohio,Office Supplies,Paper,Product 223,Customer 176,4,150.95,603.8,22.89
+2021-07-06,South,Ohio,Furniture,Chairs,Product 97,Customer 43,5,167.98,839.9,60.17
+2019-10-18,West,Florida,Office Supplies,Binders,Product 68,Customer 55,2,275.41,550.82,56.77
+2019-04-16,West,Texas,Technology,Phones,Product 188,Customer 183,2,157.76,315.52,32.58
+2020-08-28,South,Illinois,Technology,Phones,Product 274,Customer 160,4,126.89,507.56,63.54
+2020-11-01,East,Texas,Furniture,Tables,Product 11,Customer 13,4,439.87,1759.48,300.39
+2021-09-15,South,Georgia,Technology,Phones,Product 195,Customer 32,2,141.51,283.02,33.27
+2020-01-06,South,New York,Technology,Accessories,Product 106,Customer 178,2,375.61,751.22,103.53
+2020-02-23,East,Illinois,Technology,Computers,Product 216,Customer 170,2,415.21,830.42,93.75
+2020-08-25,Central,New York,Furniture,Tables,Product 215,Customer 27,3,24.69,74.07,11.27
+2018-12-24,East,Illinois,Technology,Computers,Product 59,Customer 28,2,524.38,1048.76,81.08
+2020-08-29,West,Illinois,Office Supplies,Binders,Product 268,Customer 52,2,439.17,878.34,48.73
+2021-12-02,South,Illinois,Office Supplies,Storage,Product 83,Customer 11,3,292.23,876.69,87.34
+2019-10-30,West,Georgia,Technology,Accessories,Product 170,Customer 61,4,476.8,1907.2,160.15
+2019-01-08,East,Texas,Furniture,Bookcases,Product 294,Customer 172,3,76.01,228.03,40.48
+2020-10-28,East,Texas,Office Supplies,Binders,Product 52,Customer 66,1,195.16,195.16,15.32
+2021-02-19,South,Illinois,Technology,Phones,Product 136,Customer 119,3,244.92,734.76,89.32
+2021-10-03,West,California,Furniture,Bookcases,Product 149,Customer 93,4,86.49,345.96,22.01
+2019-11-07,South,Texas,Technology,Accessories,Product 49,Customer 195,6,258.12,1548.72,192.62
+2018-03-31,West,New York,Furniture,Bookcases,Product 169,Customer 92,2,229.11,458.22,42.06
+2019-11-29,Central,Texas,Office Supplies,Storage,Product 191,Customer 88,2,518.72,1037.44,65.0
+2021-09-01,South,Pennsylvania,Furniture,Bookcases,Product 234,Customer 70,2,399.7,799.4,59.19
+2021-04-16,South,Pennsylvania,Office Supplies,Storage,Product 86,Customer 29,2,95.65,191.3,11.48
+2019-06-24,East,New York,Furniture,Tables,Product 54,Customer 107,2,62.28,124.56,20.42
+2020-01-02,South,New York,Technology,Accessories,Product 195,Customer 200,4,555.55,2222.2,302.65
+2020-05-18,East,New York,Office Supplies,Storage,Product 248,Customer 125,5,21.92,109.6,11.83
+2018-02-10,South,California,Furniture,Chairs,Product 33,Customer 67,1,250.42,250.42,25.29
+2020-01-10,East,Florida,Technology,Accessories,Product 174,Customer 133,2,175.88,351.76,56.87
+2019-05-17,East,Pennsylvania,Technology,Computers,Product 128,Customer 124,3,328.77,986.31,89.4
+2020-08-16,South,New York,Office Supplies,Storage,Product 286,Customer 157,2,317.87,635.74,74.8
+2021-03-14,West,Georgia,Furniture,Bookcases,Product 254,Customer 43,5,52.13,260.65,43.65
+2021-05-09,Central,Florida,Furniture,Chairs,Product 170,Customer 72,3,157.38,472.14,66.44
+2020-07-17,West,Pennsylvania,Furniture,Tables,Product 207,Customer 61,2,393.54,787.08,76.47
+2019-04-06,South,Georgia,Furniture,Chairs,Product 46,Customer 128,2,314.62,629.24,57.75
+2020-01-02,East,Georgia,Office Supplies,Paper,Product 10,Customer 27,7,181.44,1270.08,68.49
+2020-01-22,East,California,Office Supplies,Paper,Product 47,Customer 155,1,268.67,268.67,18.44
+2020-07-13,Central,Florida,Technology,Computers,Product 234,Customer 88,1,88.35,88.35,13.71
+2020-06-27,West,Georgia,Office Supplies,Binders,Product 170,Customer 144,6,32.89,197.34,17.57
+2021-06-30,South,Ohio,Technology,Computers,Product 232,Customer 30,4,234.07,936.28,61.41
+2019-01-25,West,California,Furniture,Tables,Product 175,Customer 91,4,531.88,2127.52,451.85
+2020-06-01,Central,Texas,Technology,Accessories,Product 24,Customer 43,4,188.68,754.72,121.97
+2018-09-13,South,Texas,Office Supplies,Binders,Product 131,Customer 157,1,250.8,250.8,22.7
+2019-12-10,East,Pennsylvania,Furniture,Bookcases,Product 111,Customer 118,3,190.3,570.9,39.15
+2019-03-26,Central,Texas,Furniture,Tables,Product 213,Customer 12,4,210.93,843.72,73.34
+2018-01-10,East,Georgia,Technology,Computers,Product 235,Customer 169,3,223.67,671.01,86.27
+2020-04-03,West,Georgia,Technology,Computers,Product 3,Customer 136,5,480.98,2404.9,382.5
+2020-03-08,South,Georgia,Technology,Phones,Product 261,Customer 200,5,176.86,884.3,146.11
+2021-06-19,West,New York,Furniture,Tables,Product 54,Customer 100,1,60.78,60.78,13.0
+2021-06-28,Central,Pennsylvania,Technology,Computers,Product 215,Customer 156,3,359.48,1078.44,109.04
+2020-05-26,Central,Pennsylvania,Technology,Phones,Product 176,Customer 76,2,100.55,201.1,24.28
+2020-10-25,West,Pennsylvania,Office Supplies,Binders,Product 263,Customer 77,3,242.15,726.45,46.54
+2021-02-16,Central,Florida,Technology,Computers,Product 103,Customer 54,4,129.89,519.56,92.35
+2020-10-12,Central,Ohio,Technology,Computers,Product 68,Customer 182,2,359.34,718.68,74.72
+2019-01-09,Central,Texas,Technology,Phones,Product 181,Customer 144,3,465.48,1396.44,218.73
+2020-12-24,South,Illinois,Office Supplies,Storage,Product 217,Customer 4,3,328.7,986.1,70.3
+2018-05-26,East,Pennsylvania,Technology,Phones,Product 75,Customer 14,4,85.77,343.08,58.22
+2018-08-12,West,Illinois,Technology,Phones,Product 83,Customer 74,2,154.41,308.82,24.26
+2021-06-16,West,California,Technology,Accessories,Product 152,Customer 53,1,12.21,12.21,2.06
+2018-06-26,Central,Georgia,Technology,Phones,Product 53,Customer 158,3,258.25,774.75,82.1
+2020-05-02,West,Pennsylvania,Technology,Computers,Product 122,Customer 131,1,235.21,235.21,27.43
+2021-07-29,East,Pennsylvania,Technology,Accessories,Product 199,Customer 107,2,428.34,856.68,55.15
+2018-03-04,East,California,Technology,Accessories,Product 129,Customer 52,1,331.12,331.12,59.36
+2021-05-25,West,Ohio,Technology,Accessories,Product 280,Customer 190,2,397.93,795.86,75.1
+2020-04-06,West,Illinois,Technology,Phones,Product 230,Customer 46,4,142.77,571.08,92.85
+2020-03-05,West,New York,Technology,Phones,Product 264,Customer 31,1,178.14,178.14,31.81
+2019-11-20,South,Illinois,Office Supplies,Binders,Product 285,Customer 68,4,425.63,1702.52,125.71
+2018-04-15,Central,California,Furniture,Bookcases,Product 170,Customer 120,3,53.7,161.1,9.85
+2021-01-27,East,New York,Technology,Phones,Product 166,Customer 153,2,405.53,811.06,126.89
+2019-05-26,Central,Georgia,Furniture,Tables,Product 294,Customer 141,3,40.43,121.29,11.81
+2019-01-20,Central,Florida,Office Supplies,Binders,Product 95,Customer 134,1,81.52,81.52,3.16
+2019-02-09,West,Pennsylvania,Furniture,Tables,Product 279,Customer 138,3,338.0,1014.0,207.72
+2020-04-02,Central,Florida,Office Supplies,Binders,Product 110,Customer 170,3,154.8,464.4,53.56
+2019-06-02,Central,Illinois,Office Supplies,Paper,Product 112,Customer 193,1,41.55,41.55,2.16
+2019-04-21,South,California,Technology,Computers,Product 59,Customer 172,2,51.22,102.44,6.75
+2019-12-10,West,Florida,Office Supplies,Paper,Product 21,Customer 175,2,272.75,545.5,40.62
+2020-02-10,East,Pennsylvania,Office Supplies,Paper,Product 132,Customer 139,1,129.83,129.83,15.0
+2020-11-12,East,Ohio,Technology,Accessories,Product 264,Customer 131,3,445.48,1336.44,229.23
+2020-09-23,East,Illinois,Office Supplies,Paper,Product 99,Customer 83,4,210.3,841.2,40.73
+2019-11-08,East,New York,Technology,Phones,Product 276,Customer 137,2,349.91,699.82,49.54
+2019-12-15,East,Florida,Furniture,Tables,Product 110,Customer 176,2,134.99,269.98,29.6
+2018-03-24,West,Pennsylvania,Office Supplies,Binders,Product 37,Customer 192,5,71.53,357.65,20.65
+2021-03-14,East,Georgia,Technology,Phones,Product 170,Customer 10,2,224.65,449.3,38.47
+2021-01-13,East,New York,Furniture,Bookcases,Product 129,Customer 143,4,140.35,561.4,118.82
+2021-01-06,West,Illinois,Furniture,Tables,Product 209,Customer 100,2,22.4,44.8,3.47
+2019-04-02,South,Pennsylvania,Office Supplies,Storage,Product 162,Customer 5,4,23.57,94.28,3.26
+2018-01-01,East,California,Office Supplies,Storage,Product 33,Customer 194,6,273.13,1638.78,87.64
+2018-02-20,East,Texas,Technology,Computers,Product 184,Customer 129,3,254.64,763.92,119.07
+2019-11-16,Central,Texas,Furniture,Chairs,Product 145,Customer 196,2,37.34,74.68,6.83
+2019-12-18,South,California,Office Supplies,Paper,Product 243,Customer 41,2,377.5,755.0,67.65
+2019-03-25,West,Pennsylvania,Technology,Phones,Product 280,Customer 76,3,461.09,1383.27,153.51
+2020-05-30,Central,Ohio,Technology,Phones,Product 6,Customer 142,3,160.81,482.43,67.01
+2019-05-03,East,California,Technology,Phones,Product 3,Customer 147,1,330.16,330.16,46.13
+2018-02-03,East,Illinois,Technology,Accessories,Product 108,Customer 192,2,19.369999999999997,38.74,3.89
+2021-10-03,Central,Florida,Technology,Computers,Product 212,Customer 166,1,298.7,298.7,20.65
+2018-04-05,West,New York,Technology,Phones,Product 114,Customer 158,2,50.81,101.62,9.15
+2020-12-31,East,New York,Office Supplies,Binders,Product 291,Customer 14,4,193.18,772.72,72.76
+2018-06-03,East,Illinois,Technology,Accessories,Product 35,Customer 65,5,45.39,226.95,33.76
+2018-09-07,South,Ohio,Furniture,Bookcases,Product 183,Customer 33,5,21.54,107.7,7.32
+2019-11-05,West,Texas,Technology,Computers,Product 146,Customer 159,2,321.59,643.18,109.02
+2019-03-14,Central,Georgia,Furniture,Bookcases,Product 231,Customer 85,4,75.09,300.36,41.52
+2018-04-28,Central,New York,Technology,Computers,Product 290,Customer 146,5,90.01,450.05,72.14
+2020-02-10,South,New York,Office Supplies,Paper,Product 3,Customer 81,5,86.2,431.0,43.32
+2021-08-22,South,Illinois,Furniture,Bookcases,Product 185,Customer 35,3,450.36,1351.08,178.42
+2018-09-25,Central,Georgia,Technology,Computers,Product 237,Customer 115,4,68.62,274.48,40.46
+2020-12-13,South,Texas,Office Supplies,Paper,Product 90,Customer 166,2,351.42,702.84,47.98
+2018-08-24,Central,New York,Technology,Phones,Product 276,Customer 51,5,83.26,416.3,46.53
+2019-01-24,East,Texas,Office Supplies,Storage,Product 10,Customer 130,4,44.61,178.44,7.24
+2020-09-16,South,Florida,Technology,Phones,Product 19,Customer 142,1,188.02,188.02,10.36
+2020-02-02,South,New York,Office Supplies,Storage,Product 188,Customer 101,4,23.09,92.36,8.57
+2019-02-05,Central,New York,Furniture,Tables,Product 238,Customer 129,6,225.84,1355.04,221.89
+2019-09-16,South,Ohio,Technology,Phones,Product 258,Customer 3,1,361.2,361.2,46.11
+2020-02-06,West,New York,Technology,Phones,Product 229,Customer 41,4,127.56,510.24,83.2
+2021-08-19,West,Georgia,Furniture,Tables,Product 184,Customer 11,1,280.64,280.64,25.0
+2020-07-07,West,Texas,Furniture,Chairs,Product 136,Customer 95,2,264.23,528.46,91.45
+2021-05-15,West,Ohio,Furniture,Bookcases,Product 199,Customer 121,3,294.52,883.56,174.3
+2021-06-06,East,Ohio,Office Supplies,Binders,Product 53,Customer 181,6,81.51,489.06,22.44
+2020-05-02,Central,Illinois,Technology,Computers,Product 297,Customer 140,1,118.77,118.77,10.61
+2019-08-01,South,Pennsylvania,Technology,Phones,Product 188,Customer 151,4,264.47,1057.88,105.12
+2018-03-16,Central,Pennsylvania,Technology,Phones,Product 115,Customer 133,7,377.44,2642.08,339.03
+2019-03-11,Central,Georgia,Office Supplies,Paper,Product 247,Customer 155,3,426.21,1278.63,91.97
+2018-04-13,West,Georgia,Furniture,Tables,Product 85,Customer 59,3,180.97,542.91,89.76
+2021-12-16,Central,Florida,Furniture,Tables,Product 77,Customer 48,2,76.1,152.2,22.72
+2020-02-03,East,Florida,Furniture,Chairs,Product 213,Customer 85,5,111.67,558.35,115.74
+2020-01-08,South,Georgia,Technology,Phones,Product 246,Customer 54,1,161.96,161.96,19.74
+2020-03-16,South,California,Technology,Phones,Product 125,Customer 12,3,212.7,638.1,82.85
+2021-08-22,West,New York,Furniture,Tables,Product 263,Customer 11,2,270.89,541.78,69.71
+2018-04-08,East,New York,Technology,Phones,Product 133,Customer 47,1,102.74,102.74,11.88
+2020-03-08,East,Illinois,Technology,Accessories,Product 44,Customer 56,2,118.51,237.02,29.62
+2021-09-20,South,Georgia,Office Supplies,Storage,Product 88,Customer 57,1,188.14,188.14,19.64
+2020-05-08,West,New York,Office Supplies,Storage,Product 262,Customer 68,2,113.13,226.26,5.43
+2019-03-11,Central,Georgia,Furniture,Tables,Product 36,Customer 59,4,98.2,392.8,46.62
+2019-03-23,West,Texas,Office Supplies,Paper,Product 9,Customer 52,1,152.26,152.26,14.72
+2021-08-24,South,New York,Technology,Computers,Product 50,Customer 46,6,100.7,604.2,68.07
+2018-09-06,East,Texas,Office Supplies,Storage,Product 48,Customer 124,3,522.27,1566.81,176.21
+2018-06-15,East,Pennsylvania,Technology,Phones,Product 268,Customer 108,1,341.04,341.04,44.11
+2020-09-10,South,Florida,Office Supplies,Binders,Product 247,Customer 197,3,195.44,586.32,61.68
+2021-09-20,East,Pennsylvania,Office Supplies,Paper,Product 69,Customer 66,3,405.51,1216.53,34.03
+2020-10-16,East,Illinois,Office Supplies,Binders,Product 279,Customer 105,4,44.93,179.72,14.05
+2019-06-26,East,California,Office Supplies,Binders,Product 296,Customer 134,6,140.58,843.48,33.89
+2020-01-29,East,Pennsylvania,Furniture,Tables,Product 106,Customer 177,5,84.87,424.35,76.82
+2021-02-03,Central,Texas,Office Supplies,Paper,Product 80,Customer 110,2,133.11,266.22,14.01
+2018-03-22,Central,Illinois,Technology,Computers,Product 275,Customer 109,2,226.97,453.94,80.8
+2018-05-13,Central,Pennsylvania,Technology,Accessories,Product 105,Customer 106,2,305.05,610.1,64.25
+2020-03-07,South,New York,Technology,Computers,Product 190,Customer 144,2,105.27,210.54,11.47
+2020-06-18,Central,Illinois,Technology,Accessories,Product 296,Customer 89,4,338.94,1355.76,136.17
+2018-05-18,West,Texas,Technology,Accessories,Product 118,Customer 115,2,221.97,443.94,76.18
+2018-07-03,East,Florida,Technology,Phones,Product 261,Customer 103,6,395.21,2371.26,354.48
+2021-11-25,East,New York,Office Supplies,Storage,Product 200,Customer 163,4,45.21,180.84,4.77
+2021-09-15,West,Georgia,Furniture,Bookcases,Product 223,Customer 23,2,402.66,805.32,174.16
+2020-02-24,West,Ohio,Furniture,Chairs,Product 41,Customer 156,3,332.93,998.79,198.88
+2020-09-10,South,Pennsylvania,Furniture,Tables,Product 267,Customer 74,3,371.9,1115.7,137.23
+2018-03-10,East,New York,Technology,Computers,Product 254,Customer 113,4,93.39,373.56,21.52
+2019-06-30,Central,Florida,Furniture,Bookcases,Product 18,Customer 154,3,26.26,78.78,5.45
+2018-02-22,West,New York,Technology,Computers,Product 19,Customer 93,3,62.24,186.72,23.85
+2018-07-24,East,New York,Furniture,Tables,Product 45,Customer 71,4,163.54,654.16,111.65
+2018-05-06,South,Pennsylvania,Office Supplies,Paper,Product 103,Customer 133,2,200.34,400.68,22.77
+2018-02-12,East,Texas,Furniture,Tables,Product 282,Customer 73,5,400.7,2003.5,397.29
+2018-04-21,Central,Ohio,Technology,Computers,Product 142,Customer 58,3,265.31,795.93,139.82
+2020-01-31,South,Pennsylvania,Technology,Phones,Product 295,Customer 2,2,200.94,401.88,23.69
+2021-04-21,South,Texas,Office Supplies,Binders,Product 287,Customer 19,4,369.17,1476.68,151.58
+2020-04-27,Central,Texas,Technology,Accessories,Product 263,Customer 66,2,211.92,423.84,37.22
+2018-04-05,Central,Georgia,Technology,Computers,Product 194,Customer 145,3,281.97,845.91,63.48
+2021-10-29,Central,Georgia,Office Supplies,Binders,Product 236,Customer 151,1,347.96,347.96,23.37
+2020-06-18,East,Illinois,Furniture,Chairs,Product 35,Customer 98,2,93.2,186.4,21.11
+2018-12-26,West,Ohio,Technology,Phones,Product 212,Customer 91,5,195.17,975.85,138.82
+2020-06-18,East,Illinois,Technology,Computers,Product 128,Customer 74,2,356.35,712.7,44.59
+2018-10-08,Central,Texas,Furniture,Chairs,Product 284,Customer 46,3,128.19,384.57,51.85
+2021-05-03,Central,Florida,Office Supplies,Paper,Product 294,Customer 69,3,253.92,761.76,74.92
+2021-05-03,West,Georgia,Furniture,Tables,Product 103,Customer 61,1,259.37,259.37,33.52
+2019-10-29,Central,Florida,Technology,Phones,Product 118,Customer 52,3,249.53,748.59,123.79
+2018-04-03,Central,New York,Furniture,Tables,Product 55,Customer 31,6,61.26,367.56,78.44
+2019-11-03,South,California,Furniture,Tables,Product 278,Customer 11,2,144.31,288.62,30.37
+2018-03-02,Central,Georgia,Office Supplies,Paper,Product 295,Customer 71,2,80.93,161.86,5.74
+2019-09-26,Central,Pennsylvania,Office Supplies,Binders,Product 114,Customer 193,3,222.4,667.2,34.46
+2020-12-10,East,Pennsylvania,Technology,Phones,Product 245,Customer 139,1,186.05,186.05,23.11
+2021-11-27,Central,Pennsylvania,Furniture,Tables,Product 90,Customer 118,2,264.51,529.02,100.36
+2020-10-25,South,Ohio,Furniture,Tables,Product 5,Customer 4,2,151.93,303.86,30.76
+2019-08-27,South,Texas,Technology,Phones,Product 167,Customer 93,5,213.71,1068.55,128.19
+2019-11-13,West,Illinois,Technology,Accessories,Product 122,Customer 69,3,586.73,1760.19,140.01
+2019-06-18,Central,Ohio,Office Supplies,Storage,Product 95,Customer 128,5,193.92,969.6,55.36
+2021-11-29,South,Ohio,Office Supplies,Binders,Product 187,Customer 103,2,34.46,68.92,4.35
+2020-04-17,West,New York,Office Supplies,Paper,Product 295,Customer 176,5,23.08,115.4,11.66
+2019-10-07,Central,Florida,Furniture,Bookcases,Product 285,Customer 111,2,57.56,115.12,7.07
+2018-08-21,West,New York,Office Supplies,Binders,Product 243,Customer 3,5,204.85,1024.25,108.92
+2019-06-08,South,New York,Furniture,Chairs,Product 265,Customer 137,2,235.08,470.16,82.22
+2018-12-12,South,Illinois,Technology,Accessories,Product 129,Customer 144,2,365.32,730.64,80.02
+2020-12-05,South,Texas,Technology,Phones,Product 84,Customer 16,3,97.45,292.35,48.65
+2019-06-30,South,Texas,Furniture,Chairs,Product 231,Customer 191,4,13.06,52.24,8.88
+2021-01-06,Central,Ohio,Office Supplies,Paper,Product 287,Customer 143,3,180.18,540.54,29.92
+2021-01-01,East,Pennsylvania,Office Supplies,Paper,Product 63,Customer 90,3,121.44,364.32,14.29
+2020-03-04,West,New York,Technology,Computers,Product 146,Customer 91,3,523.98,1571.94,279.54
+2018-09-06,South,Georgia,Office Supplies,Storage,Product 41,Customer 98,3,26.78,80.34,6.49
+2018-02-16,South,New York,Technology,Accessories,Product 86,Customer 164,1,141.36,141.36,18.02
+2021-02-18,South,Texas,Office Supplies,Paper,Product 41,Customer 42,3,227.85,683.55,15.75
+2018-08-02,Central,Ohio,Office Supplies,Binders,Product 150,Customer 182,3,380.99,1142.97,85.13
+2018-08-27,South,Illinois,Office Supplies,Storage,Product 228,Customer 200,1,29.08,29.08,1.42
+2020-12-15,South,Pennsylvania,Office Supplies,Storage,Product 86,Customer 48,2,447.47,894.94,37.36
+2018-12-16,West,Illinois,Furniture,Bookcases,Product 41,Customer 54,4,92.23,368.92,69.37
+2018-04-17,East,Texas,Furniture,Chairs,Product 33,Customer 122,2,29.42,58.84,8.29
+2020-04-10,East,Pennsylvania,Technology,Phones,Product 269,Customer 196,6,76.08,456.48,26.44
+2018-02-17,Central,New York,Furniture,Bookcases,Product 44,Customer 168,2,58.18,116.36,19.89
+2018-12-03,West,Florida,Office Supplies,Paper,Product 146,Customer 114,4,62.58,250.32,16.18
+2020-11-15,West,New York,Technology,Phones,Product 15,Customer 9,4,372.59,1490.36,251.82
+2020-03-14,Central,Georgia,Technology,Accessories,Product 240,Customer 139,2,450.61,901.22,111.64
+2021-07-04,South,New York,Office Supplies,Storage,Product 277,Customer 46,2,329.11,658.22,71.68
+2018-01-08,South,Pennsylvania,Technology,Computers,Product 269,Customer 164,4,80.58,322.32,25.87
+2019-09-17,Central,Ohio,Technology,Computers,Product 247,Customer 139,3,115.43,346.29,28.93
+2021-06-30,South,Illinois,Furniture,Bookcases,Product 188,Customer 106,2,207.12,414.24,86.34
+2019-12-20,Central,California,Office Supplies,Binders,Product 1,Customer 134,3,297.41,892.23,86.35
+2018-10-30,Central,Georgia,Furniture,Chairs,Product 274,Customer 3,1,287.27,287.27,46.83
+2019-10-01,South,Illinois,Technology,Accessories,Product 5,Customer 197,5,224.5,1122.5,68.01
+2018-02-25,West,California,Office Supplies,Paper,Product 281,Customer 96,2,151.41,302.82,22.57
+2019-12-27,South,Pennsylvania,Furniture,Chairs,Product 128,Customer 42,1,349.17,349.17,30.08
+2019-06-10,South,Pennsylvania,Technology,Computers,Product 113,Customer 68,1,306.9,306.9,21.15
+2019-04-19,West,Illinois,Furniture,Chairs,Product 146,Customer 167,4,333.32,1333.28,256.67
+2018-01-28,Central,Pennsylvania,Technology,Computers,Product 97,Customer 18,2,264.18,528.36,34.14
+2018-03-19,Central,Texas,Furniture,Bookcases,Product 234,Customer 159,1,108.88,108.88,11.06
+2021-05-24,South,Florida,Office Supplies,Paper,Product 165,Customer 5,5,139.35,696.75,21.77
+2021-11-10,East,New York,Furniture,Bookcases,Product 53,Customer 73,3,64.9,194.7,40.67
+2018-12-31,South,California,Office Supplies,Binders,Product 120,Customer 24,1,55.37,55.37,4.96
+2019-10-28,South,Florida,Furniture,Bookcases,Product 176,Customer 108,5,273.1,1365.5,223.36
+2019-06-10,Central,Georgia,Office Supplies,Paper,Product 17,Customer 85,1,360.79,360.79,30.67
+2019-11-30,East,Illinois,Furniture,Bookcases,Product 201,Customer 19,4,362.26,1449.04,249.58
+2021-08-28,West,Florida,Technology,Accessories,Product 129,Customer 98,2,141.54,283.08,29.86
+2020-06-01,West,Pennsylvania,Furniture,Bookcases,Product 227,Customer 64,4,87.94,351.76,75.84
+2020-10-27,West,Georgia,Technology,Phones,Product 49,Customer 134,3,216.54,649.62,90.12
+2020-10-23,South,Pennsylvania,Technology,Phones,Product 160,Customer 83,3,95.79,287.37,38.86
+2020-07-07,East,Texas,Furniture,Tables,Product 130,Customer 124,1,143.82,143.82,22.38
+2020-01-20,West,Ohio,Technology,Accessories,Product 27,Customer 171,5,359.37,1796.85,146.99
+2018-12-29,West,Pennsylvania,Furniture,Bookcases,Product 167,Customer 4,4,279.4,1117.6,165.51
+2021-07-21,East,Pennsylvania,Furniture,Chairs,Product 125,Customer 3,2,168.12,336.24,38.59
+2020-03-16,South,New York,Furniture,Tables,Product 191,Customer 198,2,376.84,753.68,136.46
+2020-01-09,West,Georgia,Furniture,Bookcases,Product 47,Customer 176,2,126.24,252.48,17.45
+2020-11-04,East,California,Technology,Accessories,Product 183,Customer 166,3,137.17000000000002,411.51,23.2
+2021-04-30,East,New York,Furniture,Tables,Product 250,Customer 60,4,32.73,130.92,8.41
+2019-04-30,Central,Georgia,Office Supplies,Storage,Product 99,Customer 6,5,299.31,1496.55,60.74
+2018-01-28,Central,New York,Technology,Accessories,Product 129,Customer 11,2,267.46,534.92,86.45
+2019-12-15,South,Illinois,Office Supplies,Storage,Product 278,Customer 179,3,79.29,237.87,7.27
+2020-11-28,West,Ohio,Office Supplies,Binders,Product 166,Customer 188,6,130.82,784.92,65.97
+2021-07-20,West,Texas,Office Supplies,Paper,Product 272,Customer 40,3,313.48,940.44,73.33
+2021-06-08,Central,Ohio,Office Supplies,Paper,Product 233,Customer 1,2,119.92,239.84,16.65
+2018-03-27,South,New York,Technology,Computers,Product 10,Customer 159,3,111.92,335.76,49.92
+2018-05-06,West,Ohio,Office Supplies,Storage,Product 33,Customer 169,3,14.52,43.56,1.55
+2020-03-22,West,Georgia,Technology,Accessories,Product 283,Customer 40,4,311.33,1245.32,134.79
+2019-06-21,Central,Pennsylvania,Technology,Accessories,Product 165,Customer 29,3,66.18,198.54,24.5
+2018-05-25,East,California,Furniture,Tables,Product 67,Customer 46,3,2.88,8.64,1.76
+2021-05-20,East,Georgia,Furniture,Bookcases,Product 99,Customer 26,1,303.57,303.57,26.41
+2018-01-25,South,Georgia,Furniture,Tables,Product 270,Customer 160,5,239.84,1199.2,108.08
+2021-11-18,Central,California,Technology,Computers,Product 188,Customer 57,2,413.79,827.58,56.59
+2018-03-08,East,California,Technology,Computers,Product 107,Customer 168,1,156.87,156.87,20.97
+2018-08-21,South,California,Office Supplies,Binders,Product 185,Customer 143,2,126.84,253.68,21.71
+2018-04-19,Central,California,Technology,Accessories,Product 137,Customer 136,5,371.15,1855.75,102.2
+2021-03-15,East,Illinois,Furniture,Tables,Product 40,Customer 56,6,363.57,2181.42,472.92
+2018-04-21,East,Florida,Technology,Phones,Product 273,Customer 99,4,389.98,1559.92,99.7
+2018-08-16,West,New York,Furniture,Bookcases,Product 286,Customer 192,5,73.16,365.8,66.55
+2018-04-21,East,Ohio,Technology,Accessories,Product 235,Customer 180,4,120.35,481.4,70.22
+2018-02-03,East,New York,Technology,Accessories,Product 93,Customer 141,2,271.58,543.16,71.87
+2019-09-15,Central,New York,Office Supplies,Storage,Product 274,Customer 154,3,165.34,496.02,11.32
+2021-10-24,Central,Ohio,Office Supplies,Paper,Product 191,Customer 106,3,119.35,358.05,30.52
+2020-01-18,Central,Florida,Technology,Accessories,Product 289,Customer 140,3,308.31,924.93,48.28
+2019-08-18,Central,Ohio,Furniture,Chairs,Product 232,Customer 115,5,327.87,1639.35,351.59
+2019-03-01,East,Illinois,Office Supplies,Binders,Product 9,Customer 133,4,15.62,62.48,7.36
+2019-09-05,East,Illinois,Furniture,Chairs,Product 114,Customer 55,3,157.29,471.87,89.92
+2019-11-23,Central,New York,Office Supplies,Binders,Product 49,Customer 10,2,125.19,250.38,13.58
+2021-07-29,West,New York,Office Supplies,Paper,Product 136,Customer 94,4,149.2,596.8,15.32
+2021-09-05,West,Illinois,Technology,Phones,Product 154,Customer 24,1,184.18,184.18,23.11
+2018-11-11,West,Texas,Technology,Accessories,Product 167,Customer 124,5,94.57,472.85,45.85
+2020-05-26,East,Illinois,Furniture,Chairs,Product 20,Customer 188,2,282.1,564.2,66.49
+2021-11-01,East,California,Technology,Accessories,Product 172,Customer 90,5,273.27,1366.35,225.8
+2021-08-05,East,Florida,Office Supplies,Paper,Product 6,Customer 163,4,396.53,1586.12,54.61
+2019-10-24,East,Illinois,Technology,Accessories,Product 269,Customer 11,1,100.01,100.01,14.57
+2018-10-04,West,Ohio,Office Supplies,Storage,Product 258,Customer 179,3,99.53,298.59,34.63
+2019-09-16,East,Pennsylvania,Furniture,Bookcases,Product 229,Customer 193,5,24.32,121.6,17.37
+2019-05-31,East,Florida,Technology,Computers,Product 222,Customer 75,1,551.09,551.09,57.84
+2021-10-05,West,Ohio,Office Supplies,Binders,Product 43,Customer 122,4,253.44,1013.76,41.64
+2020-04-22,East,Pennsylvania,Technology,Computers,Product 135,Customer 22,3,399.23,1197.69,124.6
+2018-12-16,South,New York,Office Supplies,Storage,Product 70,Customer 124,4,17.04,68.16,5.64
+2020-04-02,South,Pennsylvania,Technology,Phones,Product 293,Customer 51,4,201.12,804.48,99.4
+2021-03-06,West,Florida,Technology,Computers,Product 37,Customer 69,6,185.84,1115.04,91.38
+2020-01-29,East,Texas,Office Supplies,Paper,Product 212,Customer 109,5,6.16,30.8,2.29
+2020-06-17,West,Ohio,Office Supplies,Paper,Product 177,Customer 153,1,80.06,80.06,6.59
+2018-08-31,Central,New York,Technology,Phones,Product 180,Customer 158,3,172.84,518.52,37.02
+2019-06-27,West,Georgia,Office Supplies,Storage,Product 23,Customer 60,4,71.57,286.28,33.91
+2020-11-29,Central,New York,Furniture,Tables,Product 44,Customer 29,3,205.33,615.99,47.75
+2018-08-17,West,New York,Technology,Phones,Product 148,Customer 4,3,333.42,1000.26,151.03
+2019-07-02,East,Illinois,Office Supplies,Storage,Product 231,Customer 121,4,55.6,222.4,11.81
+2020-07-08,West,Florida,Furniture,Chairs,Product 105,Customer 140,3,334.63,1003.89,94.3
+2021-05-31,South,New York,Technology,Accessories,Product 10,Customer 97,2,379.53,759.06,78.52
+2018-01-06,East,Illinois,Technology,Computers,Product 88,Customer 16,2,19.29,38.58,1.96
+2021-09-07,Central,California,Office Supplies,Binders,Product 239,Customer 168,3,12.91,38.73,1.39
+2019-04-13,South,Illinois,Furniture,Bookcases,Product 185,Customer 28,3,24.4,73.2,8.71
+2018-03-16,South,Florida,Furniture,Chairs,Product 195,Customer 131,5,343.92,1719.6,315.54
+2018-01-04,Central,Georgia,Technology,Phones,Product 273,Customer 23,4,118.75,475.0,73.47
+2019-10-08,South,California,Furniture,Bookcases,Product 21,Customer 64,4,288.88,1155.52,97.05
+2018-04-28,Central,Georgia,Technology,Accessories,Product 202,Customer 191,4,318.42,1273.68,173.95
+2020-05-30,Central,Ohio,Furniture,Bookcases,Product 182,Customer 161,2,216.77,433.54,63.61
+2019-05-19,Central,California,Office Supplies,Binders,Product 132,Customer 100,3,205.23,615.69,59.42
+2020-08-04,Central,Florida,Furniture,Tables,Product 78,Customer 88,2,499.53,999.06,163.57
+2019-07-28,West,Texas,Office Supplies,Storage,Product 196,Customer 134,3,81.37,244.11,20.18
+2018-07-13,West,Pennsylvania,Technology,Computers,Product 124,Customer 147,5,215.1,1075.5,117.38
+2020-04-26,Central,Ohio,Furniture,Chairs,Product 230,Customer 139,2,499.83,999.66,74.29
+2019-12-16,West,Florida,Furniture,Bookcases,Product 71,Customer 80,4,504.16,2016.64,150.27
+2021-11-16,West,Pennsylvania,Technology,Computers,Product 75,Customer 168,3,129.79000000000002,389.37,51.01
+2020-11-15,Central,Texas,Technology,Phones,Product 286,Customer 137,3,254.25,762.75,101.52
+2021-12-29,West,Ohio,Technology,Phones,Product 75,Customer 187,4,249.18,996.72,66.31
+2018-06-22,South,Pennsylvania,Furniture,Chairs,Product 156,Customer 114,2,353.48,706.96,121.64
+2021-08-16,Central,New York,Technology,Computers,Product 97,Customer 28,2,414.1,828.2,142.2
+2018-11-22,East,Illinois,Furniture,Bookcases,Product 291,Customer 157,4,203.98,815.92,159.69
+2021-12-04,West,Florida,Furniture,Tables,Product 14,Customer 92,3,241.86,725.58,90.38
+2021-02-15,South,New York,Furniture,Tables,Product 258,Customer 155,3,243.73,731.19,71.75
+2020-04-15,Central,New York,Office Supplies,Storage,Product 199,Customer 126,3,160.16,480.48,55.22
+2019-12-25,West,Florida,Office Supplies,Binders,Product 116,Customer 9,2,140.02,280.04,18.5
+2018-08-13,Central,Pennsylvania,Office Supplies,Binders,Product 114,Customer 191,2,272.93,545.86,41.03
+2019-06-16,West,Texas,Technology,Phones,Product 91,Customer 113,4,102.41,409.64,34.23
+2018-04-23,Central,Georgia,Technology,Accessories,Product 127,Customer 110,2,99.15,198.3,28.2
+2018-05-20,South,Ohio,Office Supplies,Binders,Product 202,Customer 157,1,297.85,297.85,18.43
+2019-07-13,East,Texas,Technology,Computers,Product 232,Customer 117,4,156.73,626.92,102.61
+2018-01-01,South,California,Furniture,Bookcases,Product 286,Customer 100,3,262.22,786.66,161.22
+2018-03-31,East,Florida,Technology,Computers,Product 150,Customer 113,1,205.68,205.68,12.47
+2019-10-16,Central,Georgia,Office Supplies,Paper,Product 86,Customer 109,4,0.72,2.88,0.32
+2018-11-16,East,New York,Office Supplies,Storage,Product 238,Customer 166,3,330.32,990.96,24.97
+2018-05-19,East,New York,Office Supplies,Binders,Product 300,Customer 179,1,22.05,22.05,0.45
+2020-04-24,South,Pennsylvania,Technology,Phones,Product 166,Customer 116,5,139.73,698.65,69.08
+2018-09-16,South,Florida,Furniture,Bookcases,Product 233,Customer 24,3,86.19,258.57,16.26
+2020-06-20,West,Texas,Office Supplies,Paper,Product 47,Customer 30,1,302.84,302.84,25.36
+2019-11-21,Central,Texas,Technology,Accessories,Product 269,Customer 182,3,188.75,566.25,36.29
+2018-01-10,West,Pennsylvania,Office Supplies,Storage,Product 282,Customer 98,3,193.72,581.16,47.95
+2018-09-18,Central,New York,Furniture,Bookcases,Product 84,Customer 38,4,582.35,2329.4,163.21
+2018-06-21,East,Pennsylvania,Furniture,Tables,Product 158,Customer 80,2,330.61,661.22,54.07
+2020-06-16,Central,New York,Technology,Accessories,Product 61,Customer 34,2,352.32,704.64,62.82
+2018-01-13,Central,California,Furniture,Bookcases,Product 235,Customer 128,2,188.62,377.24,47.22
+2021-04-06,East,Georgia,Office Supplies,Storage,Product 122,Customer 56,2,52.7,105.4,3.61
+2018-11-17,South,Georgia,Technology,Computers,Product 210,Customer 114,1,129.86,129.86,20.61
+2021-09-04,East,Florida,Furniture,Tables,Product 281,Customer 72,4,222.64,890.56,81.6
+2018-11-25,West,California,Technology,Computers,Product 95,Customer 38,3,107.79,323.37,21.87
+2020-02-24,Central,California,Furniture,Tables,Product 75,Customer 9,2,345.17,690.34,112.42
+2020-02-16,Central,Ohio,Technology,Computers,Product 45,Customer 13,4,304.87,1219.48,94.16
+2020-06-29,West,New York,Furniture,Chairs,Product 146,Customer 157,1,128.87,128.87,22.23
+2021-12-13,West,Georgia,Technology,Computers,Product 297,Customer 93,4,58.05,232.2,13.16
+2021-01-23,Central,Ohio,Furniture,Bookcases,Product 189,Customer 98,2,53.08,106.16,13.18
+2018-11-14,East,Illinois,Furniture,Chairs,Product 242,Customer 35,4,6.49,25.96,2.19
+2018-08-24,Central,Ohio,Furniture,Tables,Product 270,Customer 106,3,17.58,52.74,6.26
+2018-11-30,West,California,Technology,Phones,Product 56,Customer 147,1,75.58,75.58,13.47
+2019-01-11,East,Georgia,Technology,Computers,Product 148,Customer 110,5,255.52,1277.6,92.86
+2021-03-06,Central,Ohio,Technology,Accessories,Product 67,Customer 158,4,459.56,1838.24,272.8
+2019-08-11,South,Georgia,Technology,Accessories,Product 93,Customer 157,2,255.79,511.58,78.61
+2019-05-28,Central,Florida,Furniture,Tables,Product 1,Customer 31,2,6.42,12.84,1.46
+2021-08-12,East,Florida,Furniture,Chairs,Product 213,Customer 106,1,178.51,178.51,22.14
+2021-09-05,Central,Florida,Furniture,Chairs,Product 6,Customer 164,5,200.47,1002.35,217.54
+2020-07-06,Central,Illinois,Furniture,Tables,Product 35,Customer 79,1,384.5,384.5,41.71
+2021-10-04,Central,California,Office Supplies,Storage,Product 59,Customer 176,4,530.83,2123.32,181.06
+2020-05-22,South,California,Office Supplies,Paper,Product 90,Customer 50,2,379.9,759.8,79.3
+2021-06-06,South,Georgia,Office Supplies,Paper,Product 19,Customer 166,3,318.49,955.47,38.94
+2018-09-27,West,Georgia,Furniture,Chairs,Product 275,Customer 86,5,345.44,1727.2,143.09
+2020-03-08,East,Illinois,Office Supplies,Paper,Product 290,Customer 186,3,101.65,304.95,28.19
+2021-08-07,East,Florida,Technology,Accessories,Product 296,Customer 176,3,174.64,523.92,59.25
+2019-12-26,East,New York,Office Supplies,Paper,Product 144,Customer 8,3,20.81,62.43,4.53
+2021-04-03,West,Pennsylvania,Office Supplies,Paper,Product 96,Customer 153,4,6.08,24.32,1.14
+2018-01-05,Central,California,Furniture,Chairs,Product 140,Customer 106,4,166.84,667.36,106.04
+2020-04-30,West,Ohio,Furniture,Chairs,Product 232,Customer 78,3,210.41,631.23,46.1
+2021-11-03,Central,New York,Furniture,Tables,Product 58,Customer 96,3,101.39,304.17,20.08
+2018-03-19,East,Georgia,Furniture,Bookcases,Product 260,Customer 7,4,192.66,770.64,138.07
+2021-12-04,West,Florida,Office Supplies,Storage,Product 175,Customer 124,2,69.35,138.7,6.21
+2019-07-28,Central,Ohio,Technology,Computers,Product 74,Customer 197,5,160.49,802.45,68.67
+2018-05-12,West,Florida,Furniture,Tables,Product 19,Customer 118,4,116.68,466.72,70.51
+2019-08-24,East,California,Office Supplies,Storage,Product 160,Customer 12,7,203.28,1422.96,94.73
+2020-12-01,East,Ohio,Technology,Computers,Product 240,Customer 12,2,551.56,1103.12,106.32
+2018-03-30,Central,California,Furniture,Tables,Product 296,Customer 195,2,14.82,29.64,5.72
+2019-02-06,West,Ohio,Office Supplies,Storage,Product 103,Customer 50,5,234.87,1174.35,85.73
+2018-10-23,Central,Georgia,Office Supplies,Paper,Product 61,Customer 70,1,335.22,335.22,14.97
+2021-08-11,Central,Texas,Furniture,Bookcases,Product 8,Customer 160,4,274.86,1099.44,81.47
+2019-09-08,East,Florida,Technology,Computers,Product 278,Customer 90,5,63.84,319.2,36.63
+2020-03-10,Central,New York,Technology,Accessories,Product 146,Customer 147,3,319.36,958.08,73.25
+2019-02-26,East,Illinois,Furniture,Bookcases,Product 174,Customer 139,2,252.67,505.34,102.17
+2020-11-12,West,California,Office Supplies,Binders,Product 242,Customer 173,2,306.4,612.8,15.18
+2019-07-29,South,California,Furniture,Bookcases,Product 45,Customer 110,3,202.92,608.76,55.92
+2018-05-23,South,Ohio,Office Supplies,Binders,Product 160,Customer 86,4,245.97,983.88,65.46
+2020-09-19,East,Georgia,Furniture,Tables,Product 291,Customer 34,1,200.48,200.48,20.44
+2019-10-27,South,Texas,Furniture,Tables,Product 234,Customer 80,2,291.43,582.86,102.25
+2018-05-25,South,Georgia,Technology,Computers,Product 119,Customer 58,6,43.31,259.86,16.87
+2021-06-02,Central,Ohio,Furniture,Tables,Product 201,Customer 47,1,60.02,60.02,3.8
+2020-10-03,Central,Ohio,Technology,Computers,Product 233,Customer 125,2,243.22,486.44,61.97
+2019-05-18,South,Texas,Furniture,Bookcases,Product 180,Customer 123,4,380.69,1522.76,334.24
+2020-03-31,Central,Ohio,Office Supplies,Binders,Product 295,Customer 33,3,227.38,682.14,26.69
+2018-04-14,South,Texas,Technology,Phones,Product 167,Customer 143,3,18.55,55.65,7.75
+2020-11-28,Central,Georgia,Technology,Phones,Product 206,Customer 152,4,85.47,341.88,41.01
+2018-07-17,West,New York,Office Supplies,Binders,Product 247,Customer 99,1,354.32,354.32,30.03
+2019-08-02,West,Pennsylvania,Furniture,Chairs,Product 223,Customer 146,5,275.25,1376.25,198.88
+2019-01-26,West,New York,Office Supplies,Storage,Product 40,Customer 190,1,127.9,127.9,10.52
+2021-04-17,South,Texas,Technology,Computers,Product 238,Customer 84,1,590.91,590.91,44.51
+2019-07-08,South,New York,Technology,Phones,Product 158,Customer 104,4,322.35,1289.4,114.58
+2020-11-04,East,Pennsylvania,Furniture,Tables,Product 168,Customer 127,2,432.4,864.8,185.55
+2021-08-05,East,Texas,Technology,Computers,Product 112,Customer 36,1,171.36,171.36,13.51
+2019-04-23,East,New York,Technology,Computers,Product 77,Customer 116,3,199.55,598.65,66.86
+2021-06-08,South,Georgia,Technology,Accessories,Product 101,Customer 53,1,232.44,232.44,37.44
+2020-07-11,Central,Illinois,Technology,Accessories,Product 223,Customer 184,2,224.67,449.34,68.2
+2019-02-24,East,Pennsylvania,Office Supplies,Binders,Product 66,Customer 76,4,271.93,1087.72,128.43
+2018-06-06,East,California,Furniture,Chairs,Product 287,Customer 92,2,309.34,618.68,58.09
+2019-07-04,East,Florida,Furniture,Chairs,Product 222,Customer 180,3,136.27,408.81,79.58
+2021-01-25,Central,Pennsylvania,Technology,Accessories,Product 208,Customer 98,4,368.7,1474.8,88.2
+2020-10-17,West,New York,Office Supplies,Storage,Product 244,Customer 36,4,16.67,66.68,6.7
+2020-09-23,South,Ohio,Furniture,Tables,Product 214,Customer 40,3,262.96,788.88,58.2
+2021-12-05,West,New York,Office Supplies,Storage,Product 6,Customer 19,3,89.63,268.89,19.41
+2020-08-08,West,Georgia,Technology,Phones,Product 224,Customer 35,2,108.86,217.72,32.43
+2018-10-16,South,Georgia,Furniture,Bookcases,Product 218,Customer 160,3,85.08,255.24,22.82
+2021-07-01,South,Georgia,Furniture,Chairs,Product 197,Customer 91,2,30.79,61.58,7.2
+2018-07-15,South,California,Furniture,Bookcases,Product 296,Customer 128,4,181.27,725.08,52.61
+2019-08-21,Central,Pennsylvania,Technology,Phones,Product 280,Customer 148,2,212.35,424.7,60.26
+2019-06-01,East,Georgia,Office Supplies,Binders,Product 189,Customer 29,3,348.76,1046.28,119.48
+2020-05-14,East,New York,Technology,Accessories,Product 270,Customer 193,2,236.86,473.72,64.89
+2021-02-15,East,Texas,Office Supplies,Paper,Product 126,Customer 121,3,283.4,850.2,55.6
+2020-03-16,East,Illinois,Technology,Computers,Product 28,Customer 88,2,121.31,242.62,39.08
+2021-03-28,South,Georgia,Technology,Phones,Product 263,Customer 121,3,249.59,748.77,94.05
+2020-03-25,Central,Pennsylvania,Technology,Computers,Product 181,Customer 76,3,186.67,560.01,86.76
+2018-08-16,East,Illinois,Office Supplies,Binders,Product 289,Customer 67,2,216.08,432.16,49.12
+2018-08-04,South,New York,Furniture,Tables,Product 294,Customer 14,4,38.22,152.88,10.06
+2020-08-05,East,Illinois,Technology,Accessories,Product 249,Customer 22,1,83.35,83.35,8.19
+2018-01-15,East,Illinois,Furniture,Tables,Product 130,Customer 34,3,296.36,889.08,111.15
+2021-03-26,Central,Illinois,Technology,Accessories,Product 8,Customer 190,4,300.03,1200.12,146.73
+2021-07-08,West,New York,Furniture,Tables,Product 229,Customer 95,3,343.69,1031.07,171.7
+2021-03-26,West,Georgia,Furniture,Chairs,Product 93,Customer 136,3,226.99,680.97,50.16
+2018-02-16,East,New York,Furniture,Chairs,Product 79,Customer 127,4,325.67,1302.68,264.65
+2018-11-20,West,Georgia,Office Supplies,Paper,Product 86,Customer 54,2,322.91,645.82,18.65
+2020-04-23,Central,California,Technology,Computers,Product 136,Customer 194,3,273.58,820.74,66.58
+2018-05-10,West,Georgia,Furniture,Bookcases,Product 205,Customer 122,2,77.67,155.34,16.68
+2021-12-05,West,Pennsylvania,Office Supplies,Paper,Product 200,Customer 122,3,139.87,419.61,39.71
+2018-04-05,South,California,Office Supplies,Binders,Product 148,Customer 115,5,145.58,727.9,73.35
+2019-09-19,Central,California,Office Supplies,Storage,Product 50,Customer 137,2,69.68,139.36,4.62
+2020-01-25,South,Illinois,Technology,Accessories,Product 172,Customer 70,4,527.16,2108.64,169.35
+2021-08-08,Central,Pennsylvania,Office Supplies,Binders,Product 237,Customer 198,4,256.28,1025.12,58.7
+2020-03-04,West,Florida,Technology,Computers,Product 267,Customer 87,3,113.84,341.52,47.13
+2021-07-30,West,Ohio,Technology,Computers,Product 281,Customer 3,5,308.86,1544.3,239.6
+2018-03-10,East,California,Technology,Phones,Product 211,Customer 26,3,34.42,103.26,11.33
+2018-01-11,South,Ohio,Technology,Phones,Product 113,Customer 186,6,72.27000000000001,433.62,34.76
+2021-07-01,West,California,Office Supplies,Paper,Product 13,Customer 159,5,25.07,125.35,6.16
+2020-05-21,West,Texas,Furniture,Bookcases,Product 62,Customer 23,2,147.99,295.98,56.95
+2019-07-04,South,New York,Technology,Phones,Product 57,Customer 179,3,111.5,334.5,58.54
+2021-03-03,Central,Georgia,Furniture,Chairs,Product 39,Customer 164,3,160.95,482.85,101.09
+2019-12-13,South,Ohio,Office Supplies,Paper,Product 132,Customer 42,2,298.18,596.36,12.16
+2018-01-23,East,Pennsylvania,Furniture,Chairs,Product 199,Customer 86,3,213.97,641.91,50.15
+2020-03-25,Central,New York,Furniture,Chairs,Product 226,Customer 18,6,271.34,1628.04,176.95
+2018-12-12,South,New York,Office Supplies,Binders,Product 252,Customer 28,1,62.03,62.03,1.25
+2018-10-29,South,Florida,Furniture,Tables,Product 55,Customer 114,5,84.24,421.2,36.33
+2018-12-29,East,California,Technology,Accessories,Product 38,Customer 19,5,135.31,676.55,111.34
+2019-01-31,Central,Georgia,Technology,Computers,Product 10,Customer 128,2,260.48,520.96,37.2
+2018-08-06,East,California,Furniture,Tables,Product 200,Customer 69,2,337.24,674.48,119.98
+2018-05-21,Central,Pennsylvania,Furniture,Tables,Product 295,Customer 1,3,158.78,476.34,66.93
+2020-08-15,South,Georgia,Technology,Computers,Product 224,Customer 104,6,140.19,841.14,102.26
+2021-05-18,West,California,Technology,Phones,Product 197,Customer 177,3,157.68,473.04,41.21
+2020-09-11,Central,Ohio,Office Supplies,Binders,Product 156,Customer 103,3,93.73,281.19,20.44
+2020-09-19,East,Ohio,Furniture,Tables,Product 274,Customer 88,1,164.58,164.58,22.1
+2020-04-07,Central,Florida,Furniture,Chairs,Product 91,Customer 142,4,150.85,603.4,68.42
+2019-11-14,West,Illinois,Furniture,Chairs,Product 200,Customer 28,3,35.57,106.71,10.42
+2020-09-30,Central,Georgia,Technology,Computers,Product 44,Customer 162,7,199.82,1398.74,109.08
+2018-12-22,West,New York,Office Supplies,Storage,Product 19,Customer 50,3,63.68,191.04,21.62
+2020-10-04,West,Georgia,Furniture,Tables,Product 200,Customer 17,1,452.68,452.68,64.21
+2021-09-09,Central,Georgia,Technology,Computers,Product 274,Customer 116,3,412.65,1237.95,87.55
+2021-03-02,Central,California,Furniture,Bookcases,Product 173,Customer 185,4,26.88,107.52,7.92
+2020-06-06,East,Florida,Furniture,Chairs,Product 268,Customer 118,3,526.56,1579.68,112.91
+2018-05-07,West,Florida,Technology,Computers,Product 37,Customer 10,5,41.3,206.5,19.1
+2021-02-03,South,California,Technology,Phones,Product 242,Customer 159,4,93.91,375.64,37.97
+2020-10-05,West,California,Furniture,Bookcases,Product 89,Customer 162,2,246.72,493.44,105.24
+2019-08-27,East,Georgia,Furniture,Chairs,Product 88,Customer 152,2,29.73,59.46,11.71
+2021-11-02,East,Georgia,Furniture,Bookcases,Product 113,Customer 17,2,372.54,745.08,67.49
+2020-10-10,Central,Pennsylvania,Furniture,Chairs,Product 167,Customer 31,4,142.63,570.52,120.33
+2018-02-20,West,Ohio,Technology,Computers,Product 110,Customer 196,3,106.39,319.17,22.16
+2020-11-18,West,Ohio,Furniture,Tables,Product 33,Customer 31,5,344.59,1722.95,325.76
+2021-08-12,South,New York,Office Supplies,Binders,Product 190,Customer 142,1,196.99,196.99,10.24
+2021-08-13,West,California,Furniture,Chairs,Product 69,Customer 26,2,2.87,5.74,0.39
+2020-02-18,South,New York,Technology,Computers,Product 9,Customer 125,4,329.0,1316.0,136.98
+2021-12-01,East,New York,Furniture,Bookcases,Product 46,Customer 181,3,72.41,217.23,26.22
+2020-03-24,Central,Pennsylvania,Technology,Computers,Product 244,Customer 178,5,128.85,644.25,49.82
+2021-11-29,West,Illinois,Furniture,Bookcases,Product 268,Customer 116,3,455.69,1367.07,234.71
+2021-10-01,West,California,Office Supplies,Binders,Product 93,Customer 184,3,33.78,101.34,6.36
+2019-02-24,East,Illinois,Office Supplies,Storage,Product 179,Customer 108,1,194.51,194.51,10.06
+2021-04-20,West,Florida,Furniture,Tables,Product 61,Customer 136,3,298.95,896.85,170.33
+2020-09-09,Central,Florida,Furniture,Tables,Product 238,Customer 198,3,427.32,1281.96,104.92
+2020-04-04,West,Illinois,Technology,Computers,Product 28,Customer 50,3,267.26,801.78,118.55
+2020-10-21,South,Georgia,Furniture,Bookcases,Product 91,Customer 41,3,127.65,382.95,56.11
+2019-07-21,East,Ohio,Technology,Phones,Product 146,Customer 54,5,374.85,1874.25,326.08
+2019-01-06,Central,Georgia,Office Supplies,Paper,Product 23,Customer 27,3,138.35,415.05,35.71
+2020-07-24,West,New York,Technology,Phones,Product 15,Customer 125,2,363.24,726.48,93.15
+2019-10-23,East,Florida,Technology,Phones,Product 228,Customer 152,1,391.2,391.2,41.74
+2021-12-25,South,Florida,Technology,Accessories,Product 167,Customer 59,4,146.85,587.4,44.19
+2020-08-26,West,Texas,Furniture,Chairs,Product 122,Customer 189,5,42.32,211.6,18.02
+2021-08-25,South,Florida,Office Supplies,Binders,Product 38,Customer 121,1,179.77,179.77,20.62
+2021-03-06,East,Pennsylvania,Technology,Accessories,Product 75,Customer 56,2,479.89,959.78,161.73
+2018-07-21,West,Pennsylvania,Technology,Accessories,Product 192,Customer 35,3,338.83,1016.49,75.51
+2021-12-30,West,Ohio,Office Supplies,Storage,Product 139,Customer 52,4,88.11,352.44,15.88
+2018-11-09,East,California,Office Supplies,Binders,Product 144,Customer 35,3,100.77,302.31,21.29
+2018-04-27,South,Pennsylvania,Furniture,Chairs,Product 88,Customer 195,3,393.81,1181.43,174.98
+2020-07-25,Central,New York,Office Supplies,Binders,Product 88,Customer 148,6,87.62,525.72,62.26
+2019-07-29,East,Pennsylvania,Technology,Phones,Product 268,Customer 126,2,25.14,50.28,6.34
+2018-09-01,South,Georgia,Furniture,Tables,Product 143,Customer 4,4,342.87,1371.48,180.74
+2019-06-21,West,Florida,Technology,Accessories,Product 168,Customer 112,4,64.09,256.36,43.9
+2018-03-16,West,California,Technology,Phones,Product 214,Customer 12,3,270.99,812.97,62.33
+2019-01-21,East,Pennsylvania,Furniture,Chairs,Product 272,Customer 101,5,43.17,215.85,40.67
+2021-05-18,East,Georgia,Office Supplies,Storage,Product 254,Customer 62,5,196.06,980.3,85.98
+2019-04-20,East,Pennsylvania,Furniture,Tables,Product 112,Customer 34,2,135.7,271.4,37.89
+2019-02-22,West,Texas,Office Supplies,Paper,Product 9,Customer 123,2,213.94,427.88,24.18
+2018-12-13,West,Georgia,Technology,Accessories,Product 293,Customer 192,3,12.23,36.69,4.57
+2019-10-02,South,Georgia,Technology,Phones,Product 71,Customer 181,4,212.35,849.4,126.95
+2020-07-27,Central,Georgia,Office Supplies,Binders,Product 1,Customer 161,4,377.92,1511.68,77.07
+2020-08-12,Central,California,Furniture,Chairs,Product 152,Customer 110,1,431.05,431.05,32.13
+2020-05-25,West,Texas,Office Supplies,Storage,Product 172,Customer 189,3,368.74,1106.22,114.56
+2020-02-02,Central,California,Furniture,Tables,Product 57,Customer 99,1,61.42,61.42,6.01
+2021-04-17,East,Ohio,Office Supplies,Paper,Product 188,Customer 45,2,16.53,33.06,0.88
+2021-04-20,East,Florida,Technology,Computers,Product 71,Customer 86,1,313.03,313.03,25.61
+2019-10-26,East,Georgia,Furniture,Tables,Product 298,Customer 180,5,211.51,1057.55,217.11
+2018-01-25,West,Ohio,Furniture,Tables,Product 181,Customer 69,2,7.66,15.32,2.62

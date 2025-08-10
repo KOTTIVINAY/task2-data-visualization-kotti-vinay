@@ -1,0 +1,10 @@
+# Git commands to upload your files to GitHub (replace <your-repo-url>)
+
+# from your project folder containing the files:
+git init
+git add "Sample - Superstore.csv" "Task2_Instructions.pdf" "README.md" git_commands.txt
+git commit -m "Add dataset and instructions for Task 2"
+git branch -M main
+# Create a repository on GitHub web and copy the repository URL, then:
+git remote add origin https://github.com/<your-username>/task2-data-visualization.git
+git push -u origin main
